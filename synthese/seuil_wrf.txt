@@ -1,0 +1,5 @@
+Seuil pour WRF (seuil_wrf.py, 11/12/2026 15:41) — F5 test 2, 09–22/12/2022, complexe de Bodélé, S > 0
+pas de temps communs : 112 ; mailles WRF d01 : 221 ; points ERA5 : 210
+U10 moyen : ERA5 6.07 m/s ; WRF 5.43 m/s ; 90e centile ERA5 8.21 / WRF 8.61
+p = part ERA5 ≤ 9,2 m/s = 0.963 (dépassement 3.7%) ; quantile WRF correspondant = 9.90 m/s
+RÈGLE : |9.90 − 9,2| = 0.70 → > 0,3 : Ut_WRF = 9.9 m/s

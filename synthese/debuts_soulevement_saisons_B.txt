@@ -1,0 +1,15 @@
+Débuts de soulèvement sur 5 fenêtres (SEVIRI horaire + ERA5 3 h) — 10/12/2026
+Masque des faux signaux fixes (5 fenêtres réunies) : 0.0 % des pixels ; part de la boîte Bodélé exclue : 0.0 % (≤ 10 % : masque gardé)
+Relief > 800 m exclu : 11.5 % des pixels
+
+fenêtre                    images illis.  cand.  nuit n.conf gardés Bodélé Djourab  06–11h U10 méd  >6,5   >8
+F1 (clean, Jan 2021)          214      1     49     0      0     49      2       3     63%     7.9   55%  49%
+F2 (dust, Mar 2021)           215      0    192     0      0    192     10      10     93%    10.1   91%  82%
+F3 (clean, Dec 2021)          214      0     36     0      0     36     11       0     97%     9.9   86%  83%
+F7 (clean, Dec 2023)          216      0     65     0      0     65     10       0     85%     9.3   86%  78%
+F9 (clean, Feb 2025)          204      0     23     0      0     23      7       0     74%     9.4   61%  61%
+
+Fenêtres poussière réunies : 365 candidats, dont 0 de nuit ; 0 débuts de nuit confirmés ; 365 débuts gardés
+  par région : autre 284, Bodélé 40, bande du trajet 15, Djourab 13, Kanem 13
+  heure (UTC) : 06 h : 11, 07 h : 33, 08 h : 76, 09 h : 114, 10 h : 59, 11 h : 23, 12 h : 9, 13 h : 10, 14 h : 8, 15 h : 4, 16 h : 18
+  U10 ERA5 : médiane 9.8 m/s ; > 6,5 m/s : 83 %

@@ -1,0 +1,53 @@
+Diagnostic « la nuit » — boîte Bodélé (d02), sommes sur les périodes de la fenêtre, en % de la masse présente au début
+
+F1 nuit (13 périodes) : émission 3 t ; masse au début (somme) 7160 t
+   classe 1 : reste à la fin     5 % | sortie latérale    97 % (O   55 E   -9 S   52 N   -1) | reste du bilan (dépôt + écart, émission comprise)    -2 % | dépôt attendu : chute    0 %, sec    1 %
+   classe 2 : reste à la fin     5 % | sortie latérale    97 % (O   55 E   -9 S   52 N   -1) | reste du bilan (dépôt + écart, émission comprise)    -2 % | dépôt attendu : chute    1 %, sec    1 %
+   classe 3 : reste à la fin     5 % | sortie latérale    96 % (O   55 E   -9 S   51 N   -1) | reste du bilan (dépôt + écart, émission comprise)    -0 % | dépôt attendu : chute    2 %, sec    1 %
+   classe 4 : reste à la fin     4 % | sortie latérale    91 % (O   53 E   -8 S   48 N   -1) | reste du bilan (dépôt + écart, émission comprise)     4 % | dépôt attendu : chute    8 %, sec    1 %
+   classe 5 : reste à la fin     3 % | sortie latérale    81 % (O   49 E   -7 S   40 N   -0) | reste du bilan (dépôt + écart, émission comprise)    16 % | dépôt attendu : chute   20 %, sec    1 %
+   toutes classes : reste du bilan AVEC émission R = M0 + E − M1 − F = 3 % de M0 ; dépôt attendu (chute + sec) 6 %
+   N2 : sous 200 m 19 / 43 / 45 % ; au-dessus de la couche limite 50 / 58 / 54 % (début / milieu / fin)
+F1 jour (14 périodes) : émission 170725 t ; masse au début (somme) 308 t
+   classe 1 : reste à la fin  2748 % | sortie latérale 38597 % (O 17266 E -6168 S 29108 N -1609) | reste du bilan (dépôt + écart, émission comprise) -41245 % | dépôt attendu : chute  109 %, sec 1156 %
+   classe 2 : reste à la fin  2792 % | sortie latérale 39404 % (O 17638 E -6307 S 29720 N -1647) | reste du bilan (dépôt + écart, émission comprise) -42096 % | dépôt attendu : chute  415 %, sec 1183 %
+   classe 3 : reste à la fin  2898 % | sortie latérale 41429 % (O 18575 E -6657 S 31255 N -1744) | reste du bilan (dépôt + écart, émission comprise) -44227 % | dépôt attendu : chute 1262 %, sec 1252 %
+   classe 4 : reste à la fin  3291 % | sortie latérale 49406 % (O 22288 E -8058 S 37313 N -2137) | reste du bilan (dépôt + écart, émission comprise) -52597 % | dépôt attendu : chute 5339 %, sec 1533 %
+   classe 5 : reste à la fin  4674 % | sortie latérale 82490 % (O 37868 E -14052 S 62537 N -3864) | reste du bilan (dépôt + écart, émission comprise) -87063 % | dépôt attendu : chute 30069 %, sec 2766 %
+   toutes classes : reste du bilan AVEC émission R = M0 + E − M1 − F = 6133 % de M0 ; dépôt attendu (chute + sec) 5575 %
+   N2 : sous 200 m 42 / 19 / 20 % ; au-dessus de la couche limite 57 / 18 / 51 % (début / milieu / fin)
+
+F2 nuit (13 périodes) : émission 93562 t ; masse au début (somme) 33908 t
+   classe 1 : reste à la fin    88 % | sortie latérale   255 % (O   66 E  -88 S  280 N   -2) | reste du bilan (dépôt + écart, émission comprise)  -243 % | dépôt attendu : chute    1 %, sec    9 %
+   classe 2 : reste à la fin    88 % | sortie latérale   254 % (O   65 E  -88 S  279 N   -2) | reste du bilan (dépôt + écart, émission comprise)  -242 % | dépôt attendu : chute    5 %, sec    9 %
+   classe 3 : reste à la fin    89 % | sortie latérale   251 % (O   64 E  -88 S  277 N   -2) | reste du bilan (dépôt + écart, émission comprise)  -240 % | dépôt attendu : chute   14 %, sec    9 %
+   classe 4 : reste à la fin    90 % | sortie latérale   242 % (O   61 E  -87 S  269 N   -2) | reste du bilan (dépôt + écart, émission comprise)  -232 % | dépôt attendu : chute   48 %, sec    9 %
+   classe 5 : reste à la fin    97 % | sortie latérale   218 % (O   54 E  -86 S  251 N   -1) | reste du bilan (dépôt + écart, émission comprise)  -215 % | dépôt attendu : chute  157 %, sec   10 %
+   toutes classes : reste du bilan AVEC émission R = M0 + E − M1 − F = 41 % de M0 ; dépôt attendu (chute + sec) 47 %
+   N2 : sous 200 m 18 / 42 / 44 % ; au-dessus de la couche limite 36 / 51 / 39 % (début / milieu / fin)
+F2 jour (14 périodes) : émission 790616 t ; masse au début (somme) 30682 t
+   classe 1 : reste à la fin   115 % | sortie latérale  2260 % (O  803 E -365 S 1911 N  -89) | reste du bilan (dépôt + écart, émission comprise) -2275 % | dépôt attendu : chute    5 %, sec   51 %
+   classe 2 : reste à la fin   114 % | sortie latérale  2267 % (O  806 E -367 S 1917 N  -90) | reste du bilan (dépôt + écart, émission comprise) -2282 % | dépôt attendu : chute   18 %, sec   51 %
+   classe 3 : reste à la fin   114 % | sortie latérale  2285 % (O  813 E -370 S 1933 N  -91) | reste du bilan (dépôt + écart, émission comprise) -2299 % | dépôt attendu : chute   51 %, sec   52 %
+   classe 4 : reste à la fin   112 % | sortie latérale  2345 % (O  839 E -383 S 1984 N  -95) | reste du bilan (dépôt + écart, émission comprise) -2357 % | dépôt attendu : chute  184 %, sec   54 %
+   classe 5 : reste à la fin   104 % | sortie latérale  2476 % (O  897 E -412 S 2097 N -106) | reste du bilan (dépôt + écart, émission comprise) -2481 % | dépôt attendu : chute  640 %, sec   60 %
+   toutes classes : reste du bilan AVEC émission R = M0 + E − M1 − F = 240 % de M0 ; dépôt attendu (chute + sec) 206 %
+   N2 : sous 200 m 47 / 17 / 18 % ; au-dessus de la couche limite 36 / 3 / 35 % (début / milieu / fin)
+
+F3 nuit (13 périodes) : émission 241 t ; masse au début (somme) 6286 t
+   classe 1 : reste à la fin    11 % | sortie latérale    93 % (O   37 E  -35 S   92 N   -1) | reste du bilan (dépôt + écart, émission comprise)    -4 % | dépôt attendu : chute    0 %, sec    1 %
+   classe 2 : reste à la fin    11 % | sortie latérale    93 % (O   38 E  -35 S   91 N   -1) | reste du bilan (dépôt + écart, émission comprise)    -4 % | dépôt attendu : chute    1 %, sec    1 %
+   classe 3 : reste à la fin    10 % | sortie latérale    92 % (O   38 E  -35 S   90 N   -1) | reste du bilan (dépôt + écart, émission comprise)    -1 % | dépôt attendu : chute    4 %, sec    1 %
+   classe 4 : reste à la fin     8 % | sortie latérale    85 % (O   38 E  -34 S   83 N   -1) | reste du bilan (dépôt + écart, émission comprise)     6 % | dépôt attendu : chute   13 %, sec    1 %
+   classe 5 : reste à la fin     8 % | sortie latérale    68 % (O   33 E  -30 S   66 N   -1) | reste du bilan (dépôt + écart, émission comprise)    25 % | dépôt attendu : chute   35 %, sec    1 %
+   toutes classes : reste du bilan AVEC émission R = M0 + E − M1 − F = 7 % de M0 ; dépôt attendu (chute + sec) 11 %
+   N2 : sous 200 m 23 / 31 / 23 % ; au-dessus de la couche limite 61 / 68 / 74 % (début / milieu / fin)
+F3 jour (14 périodes) : émission 128338 t ; masse au début (somme) 577 t
+   classe 1 : reste à la fin  1073 % | sortie latérale 13855 % (O 2710 E -3948 S 15707 N -614) | reste du bilan (dépôt + écart, émission comprise) -14828 % | dépôt attendu : chute   45 %, sec  470 %
+   classe 2 : reste à la fin  1132 % | sortie latérale 14779 % (O 2898 E -4225 S 16763 N -656) | reste du bilan (dépôt + écart, émission comprise) -15811 % | dépôt attendu : chute  180 %, sec  503 %
+   classe 3 : reste à la fin  1253 % | sortie latérale 16723 % (O 3294 E -4815 S 18992 N -748) | reste du bilan (dépôt + écart, émission comprise) -17876 % | dépôt attendu : chute  588 %, sec  574 %
+   classe 4 : reste à la fin  1448 % | sortie latérale 20579 % (O 4085 E -6057 S 23503 N -951) | reste du bilan (dépôt + écart, émission comprise) -21927 % | dépôt attendu : chute 2580 %, sec  729 %
+   classe 5 : reste à la fin  1569 % | sortie latérale 26906 % (O 5421 E -8410 S 31271 N -1377) | reste du bilan (dépôt + écart, émission comprise) -28374 % | dépôt attendu : chute 11532 %, sec 1045 %
+   toutes classes : reste du bilan AVEC émission R = M0 + E − M1 − F = 2828 % de M0 ; dépôt attendu (chute + sec) 2520 %
+   N2 : sous 200 m 24 / 22 / 22 % ; au-dessus de la couche limite 73 / 11 / 62 % (début / milieu / fin)
+

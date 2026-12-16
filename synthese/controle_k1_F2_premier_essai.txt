@@ -1,0 +1,6 @@
+Contrôles K1 / K1b (controle_k1.py) — runs_maison/2020-21_poussiere/wrf — 181 sorties d01, C = 2.74e-11, Ut = 9.9
+[U10 du même pas] d01 : WRF 6.293e-06 kg/m²·mailles ; formule (EROD) 6.293e-06 → écart -0.00 % | Bodélé : WRF 0 ; formule (S indépendant) 0 → écart +nan %
+[U10 du pas précédent (diagnostic)] d01 : WRF 6.293e-06 kg/m²·mailles ; formule (EROD) 6.182e-06 → écart +1.80 % | Bodélé : WRF 0 ; formule (S indépendant) 0 → écart +nan %
+carte : écart max |S indépendant − EROD| sur terre = 1.90e-07 ; émission hors terre (doit être 0) : 0
+heures avec émission : 71 pas sur 180
+K1 : RÉUSSI ; K1b par la carte (amendement du 11/12) : RÉUSSI

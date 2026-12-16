@@ -1,0 +1,75 @@
+--- a/chem/module_gocart_dust_afwa.F
++++ b/chem/module_gocart_dust_afwa.F
+@@ -286,9 +286,16 @@
+  
+       ! Call dust emission routine.
+ 
+-      call source_dust(imx, jmx, lmx, nmx, smx, dt, tc, ustar, massfrac, &
+-                       erodtot, ilwi, gravsm, volsm, airden,dz_lowest,   &
+-                       bems, ustart, g, drylimit, alpha, gamma, smois_opt)
++      ! House scheme (11/12/2026): flux = C*S*U**3*(1+Ut/U)*(1-Ut**2/U**2), U = 10 m wind,
++      ! S = SEVIRI source map stored in EROD, C = dust_alpha*1e-11. See LISEZMOI_MAISON.txt.
++      w10=(u10(i,j)**2.+v10(i,j)**2.)**0.5
++      ! K2 (11/12/2026): AFWA vegetation, roughness, soil-type and snow masks removed
++      ! (they removed 20-31 % of S*area); only the water mask (xland) is kept.
++      erodtot(1,1)=SUM(erod(i,j,:))
++      ilwi(1,1)=1
++      call source_dust_maison(imx, jmx, lmx, nmx, dt, tc, w10, erodtot,  &
++                       ilwi, volsm, airden, dz_lowest, bems, alpha)
++      ustart = 0.
+ 
+       IF(config_flags%chem_opt == 2 .or. config_flags%chem_opt == 11 ) then
+         dustin(i,j,1:5)=tc(1:5)*converi
+@@ -592,7 +599,7 @@
+         ! would be huge dust producers, which is generally not the case.
+         ! Equation derived from wind-tunnel experiments (see MB95).
+  
+-        beta=10**(13.6*massfrac(1)-6.0)  ! (unitless)
++        beta=10**(0.134*massfrac(1)-6.0)  ! LeGrand 2019 (08/12/2026)
+         IF (beta .gt. betamax) THEN
+           beta=betamax
+         ENDIF
+@@ -655,4 +662,43 @@
+   END SUBROUTINE source_dust
+ 
+ 
++  SUBROUTINE source_dust_maison(imx, jmx, lmx, nmx, dt1, tc, w10, erod, &
++                                ilwi, volsm, airden, dz_lowest, bems, alpha)
++  ! House dust emission scheme (Chad, 11/12/2026). Total vertical flux (kg m-2 s-1):
++  !   emit = alpha*1e-11 * S * U**3 * (1 + Ut/U) * (1 - Ut**2/U**2)   if U > Ut and volsm <= smlim, else 0
++  ! S = erod (SEVIRI onset frequency map written into EROD), U = 10 m wind (m/s).
++  ! Size split: AFWA distr_dust (Kok 2010), unchanged.
++  IMPLICIT NONE
++  INTEGER, INTENT(IN)   :: nmx,imx,jmx,lmx
++  INTEGER, INTENT(IN)   :: ilwi(imx,jmx)
++  REAL*8, INTENT(IN)    :: erod(imx,jmx)
++  REAL,   INTENT(IN)    :: w10
++  REAL*8, INTENT(IN)    :: airden(imx,jmx,lmx)
++  REAL*8, INTENT(INOUT) :: tc(imx,jmx,lmx,nmx)
++  REAL*8, INTENT(OUT)   :: bems(imx,jmx,nmx)
++  REAL,   INTENT(IN)    :: dt1, alpha
++  REAL*8, INTENT(IN)    :: volsm
++  REAL,   INTENT(IN)    :: dz_lowest
++  REAL*8, PARAMETER     :: ut = 9.9D0      ! threshold for WRF wind (seuil_wrf.py, F5; 9.2 m/s for ERA5)
++  REAL*8, PARAMETER     :: smlim = 0.10D0  ! layer-1 volumetric soil moisture above which E = 0
++  REAL*8    :: emit, dsrc, u
++  INTEGER   :: i, j, n
++  u = DBLE(w10)
++  emit = 0.D0
++  IF (u .gt. ut .and. erod(1,1) .gt. 0.D0 .and. ilwi(1,1) == 1 .and. volsm .le. smlim) THEN
++    emit = DBLE(alpha)*1.D-11*erod(1,1)*(u**3)*(1.D0 + ut/u)*(1.D0 - (ut**2)/(u**2))
++  ENDIF
++  DO n=1,nmx
++    DO i=1,imx
++      DO j=1,jmx
++        dsrc = emit*distr_dust(n)*dt1
++        IF (dsrc < 0.0) dsrc = 0.0
++        tc(i,j,1,n) = tc(i,j,1,n) + dsrc/dz_lowest/airden(i,j,1)
++        bems(i,j,n) = dsrc
++      END DO
++    END DO
++  END DO
++  END SUBROUTINE source_dust_maison
++
++
+ END MODULE GOCART_DUST_AFWA

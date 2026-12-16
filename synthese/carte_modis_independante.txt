@@ -1,0 +1,8 @@
+Carte des sources SEVIRI contre cartes sans SEVIRI — 12/12/2026 01:13
+MODIS Deep Blue : 1212 images (Terra + Aqua, déc–mars 2020-21 → 2024-25, 606 jours) ; cases communes 291
+R1 Spearman(notre carte, MODIS AOD ≥ 0,5) = +0.37 (règle > 0,4) → NON ; sensibilité AOD ≥ 0,2 : +0.31
+R2 Bodélé dans les 10 % les plus hauts de MODIS (seuil 35.1 %) → NON : 16.5N 16.5E : 65.5 % (rang 1/291), 16.5N 17.5E : 54.6 % (rang 5/291), 16.5N 18.5E : 25.5 % (rang 61/291), 17.5N 16.5E : 26.7 % (rang 57/291), 17.5N 17.5E : 22.7 % (rang 78/291), 17.5N 18.5E : 16.1 % (rang 103/291)
+R3 Djourab sous la médiane MODIS (9.2 %) → OUI : 18.5N 17.5E : 4.4 % (rang 220/291), 18.5N 18.5E : 5.9 % (rang 198/291), 18.5N 19.5E : 5.0 % (rang 212/291), 18.5N 20.5E : 2.9 % (rang 237/291), 19.5N 17.5E : 2.4 % (rang 249/291), 19.5N 18.5E : 1.7 % (rang 276/291), 19.5N 19.5E : 2.4 % (rang 250/291), 19.5N 20.5E : 2.4 % (rang 252/291)
+maximum MODIS : 16.5N 16.5E (65.5 %)
+VERDICT (règle écrite avant) : carte NON CONFIRMÉE par un satellite indépendant
+(description) Parajuli SSM : Spearman avec notre carte +0.40 (291 cases) ; SSM Bodélé 0.39, Djourab 0.27, médiane des cases 0.26

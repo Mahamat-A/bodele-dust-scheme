@@ -1,0 +1,9 @@
+Étape 5 — calage de l'amplitude C par bilan de masse (complexe de Bodélé (15.5, 18.0, 14.5, 19.5)) — 10/12/2026
+Passages MODIS gardés (4 bords ≥ 70 % valides, ERA5 dispo) : 93 (dont 51 avec émission prévue > 0)
+P1 : corrélation flux observé / émission prévue : tous +0.80 ; passages avec E > 0 : +0.75 (prédit > 0,4)
+Flux net observé (MEE 0,6) : médiane +1572 kg/s ; quand E = 0 : médiane +314 kg/s ; quand E > 0 : +2932 kg/s
+C (kg/s par unité) : fenêtres carte 2.49e-11 ; fenêtres test 3.32e-11 ; rapport 0.75 (P2 : prédit 0,67–1,5) ; toutes 2.75e-11
+Sensibilité à la MEE : C × 1.50 (0,4 m²/g) et × 0.67 (0,9 m²/g)
+P3 : CAMS 112 passages ; C(CAMS) 1.52e-12 contre C(MODIS, mêmes fenêtres F1–F3, F5) 2.87e-11 → rapport MODIS/CAMS 18.85 (prédit 1,5–2)
+P4 : émission journalière du complexe (C toutes fenêtres, MEE 0,6) : médiane 0.00 Tg/j, 90e centile 0.20, max 0.76 Tg/j (15/02/2023) ; jours > 0 : 102 / 140
+Moyenne sur les jours des 10 fenêtres : 0.07 Tg/j (≈ 24 Tg/an si ces jours étaient représentatifs de l'année — ils ne le sont pas : saison sèche seulement)

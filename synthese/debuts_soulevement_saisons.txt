@@ -1,0 +1,29 @@
+Débuts de soulèvement sur 5 fenêtres (SEVIRI horaire + ERA5 3 h) — 10/12/2026
+Masque des faux signaux fixes (5 fenêtres réunies) : 0.0 % des pixels ; part de la boîte Bodélé exclue : 2.0 % (≤ 10 % : masque gardé)
+Relief > 800 m exclu : 11.5 % des pixels
+
+fenêtre                    images illis.  cand.  nuit n.conf gardés Bodélé Djourab  06–11h U10 méd  >6,5   >8
+F5 (clean, Dec 2022)          408      0     78    60      0     18      9       0     67%     9.3   72%  67%
+F4 (dust, Mar 2022)           432      0    140     3      0    137      9       1     87%     9.6   81%  71%
+F6 (dust, Feb 2023)           431      1    172    51      7    128     14       2     93%    10.1   88%  82%
+F8 (dust, Jan–Feb 2024)       432      0    177    34      6    149     12       0     85%     8.9   81%  58%
+F10 (dust, Feb–Mar 2025)      432      0     19     4      0     15      1       0     80%     7.4   80%  47%
+
+Fenêtres poussière réunies : 508 candidats, dont 92 de nuit ; 13 débuts de nuit confirmés ; 429 débuts gardés
+  par région : autre 368, Bodélé 36, Kanem 11, bande du trajet 11, Djourab 3
+  heure (UTC) : 00 h : 1, 02 h : 1, 04 h : 4, 06 h : 12, 07 h : 25, 08 h : 72, 09 h : 145, 10 h : 84, 11 h : 38, 12 h : 18, 13 h : 9, 14 h : 3, 15 h : 4, 16 h : 6, 18 h : 6, 20 h : 1
+  U10 ERA5 : médiane 9.4 m/s ; > 6,5 m/s : 83 %
+  débuts de nuit confirmés (à vérifier un par un) :
+    F6  15/02/2023 20 UTC   11.4 N  11.7 E  autre              9 px  U10  3.7 m/s  poussière à 07 UTC 22.0 %
+    F6  16/02/2023 00 UTC   14.7 N   8.1 E  autre             26 px  U10  6.3 m/s  poussière à 07 UTC 69.5 %
+    F6  16/02/2023 02 UTC   13.8 N   7.0 E  autre             14 px  U10  6.1 m/s  poussière à 07 UTC 77.5 %
+    F6  16/02/2023 04 UTC   13.5 N   9.9 E  autre              9 px  U10  5.9 m/s  poussière à 07 UTC 84.1 %
+    F6  16/02/2023 04 UTC   12.5 N   9.7 E  autre             11 px  U10  5.2 m/s  poussière à 07 UTC 77.7 %
+    F6  16/02/2023 04 UTC    9.3 N  11.9 E  autre             72 px  U10  2.6 m/s  poussière à 07 UTC  8.9 %
+    F6  16/02/2023 04 UTC    8.8 N  13.8 E  autre             30 px  U10  3.5 m/s  poussière à 07 UTC 15.0 %
+    F8  21/01/2024 18 UTC   10.1 N   6.5 E  autre             10 px  U10  1.5 m/s  poussière à 07 UTC  7.2 %
+    F8  21/01/2024 18 UTC    9.9 N   4.4 E  autre             33 px  U10  2.6 m/s  poussière à 07 UTC  8.4 %
+    F8  21/01/2024 18 UTC    9.8 N   3.8 E  autre              9 px  U10  3.0 m/s  poussière à 07 UTC  8.9 %
+    F8  21/01/2024 18 UTC    9.8 N   4.9 E  autre             23 px  U10  2.4 m/s  poussière à 07 UTC  7.9 %
+    F8  21/01/2024 18 UTC    9.7 N   5.2 E  autre             14 px  U10  2.2 m/s  poussière à 07 UTC  7.8 %
+    F8  22/01/2024 18 UTC    9.8 N   4.3 E  autre             19 px  U10  2.2 m/s  poussière à 07 UTC  5.5 %
