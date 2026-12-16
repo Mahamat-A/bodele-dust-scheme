@@ -1,5 +1,7 @@
 # A dust emission scheme for Bodélé (Chad): right sources, wrong amount
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25277627.svg)](https://doi.org/10.5281/zenodo.25277627)
+
 **Question.** Can a dust emission scheme built from satellite observations of the sources (instead of soil maps) fix the
 misplaced sources of the AFWA scheme in WRF-Chem, and give the right amount of desert dust in N'Djamena PM2.5?
 
