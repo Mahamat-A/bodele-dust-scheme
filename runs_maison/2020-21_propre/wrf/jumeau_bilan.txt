@@ -1,0 +1,6 @@
+Test du jumeau (jumeau_bilan.py) — runs_maison/2020-21_propre/wrf — 2021-01-06 → 2021-01-19 — C_vrai = 2.74e-11
+[09 et 12 UTC (comme MODIS)] 28 instants, 17 avec émission : C_apparent (AOD/0,6) 2.79e-12 → R = 0.102 ; C_apparent (masse vraie) 4.86e-12 → R_masse = 0.177 ; corrélation flux/émission +0.70
+[toutes les sorties de 3 h] 112 instants, 31 avec émission : C_apparent (AOD/0,6) 3.18e-12 → R = 0.116 ; C_apparent (masse vraie) 5.54e-12 → R_masse = 0.202 ; corrélation flux/émission +0.28
+MEE effective dans la boîte : médiane 0.39 m²/g (méthode : 0,6)
+Émission vraie du complexe : 0.015 Tg/j en moyenne ; flux net sortant (masse vraie) +0.011 Tg/j
+J1 (règle) : R = 0.102 → la méthode sous-estime d'un facteur 9.8 ; C corrigé candidat = 2,74e-11 / R = 2.69e-10

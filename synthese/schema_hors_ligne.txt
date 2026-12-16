@@ -1,0 +1,21 @@
+Étape 4 — schéma hors ligne, trois cartes des sources, même vent ERA5 et même loi (Ut = 9.2 m/s) — 10/12/2026
+Part de l'émission totale par région (toutes fenêtres) :
+  ours (SEVIRI onsets)     complexe de Bodélé  83.3 % ; Djourab   2.4 %
+  AFWA (EROD × β(clay))    complexe de Bodélé  17.0 % ; Djourab  66.8 %
+  GOCART (EROD)            complexe de Bodélé  57.3 % ; Djourab  32.4 %
+
+T1 (temps, jours de test) : Spearman émission du complexe / AOD MODIS en aval ((14.5, 16.5, 12.0, 15.5)) :
+  ours (SEVIRI onsets)     r = +0.62 (70 jours)
+  AFWA (EROD × β(clay))    r = +0.62 (70 jours)
+  GOCART (EROD)            r = +0.61 (70 jours)
+
+T2 (espace, F1–F3, 42 jours, 299 cases) : Spearman émission par case / fréquence SEVIRI 09+12 UTC :
+  ours (SEVIRI onsets)     r = +0.36
+  AFWA (EROD × β(clay))    r = +0.13
+  GOCART (EROD)            r = +0.20
+
+T3 (Faya, visibilité min 06–15 UTC < 5 km) : AUC de l'émission prévue dans la boîte du Djourab :
+  ours (SEVIRI onsets)     AUC = 0.85 (34 jours de poussière sur 116)
+  AFWA (EROD × β(clay))    AUC = 0.89 (34 jours de poussière sur 116)
+  GOCART (EROD)            AUC = 0.89 (34 jours de poussière sur 116)
+  repère : AUC du vent ERA5 maximum seul dans la boîte du Djourab = 0.89

@@ -1,0 +1,13 @@
+Étape 3 — carte des sources et seuils (débuts de JOUR, 5 fenêtres, jeu B) — 10/12/2026
+Débuts de jour utilisés : 309 ; cases retenues (≥ 50 occasions) : 291 / 299 ; occasions médianes par case : 945
+Fréquence (débuts / 100 occasions) : médiane 0.00, 90e centile 0.32, max 2.29 à 16.5 N 16.5 E
+Cases sources (≥ 3 débuts et fréquence ≥ 90e centile) : 14.5N 3.5E (0.32, 3 débuts), 14.5N 16.5E (0.52, 5 débuts), 14.5N 17.5E (0.52, 5 débuts), 15.5N 5.5E (0.43, 4 débuts), 15.5N 13.5E (0.41, 4 débuts), 15.5N 15.5E (1.25, 12 débuts), 15.5N 16.5E (0.42, 4 débuts), 15.5N 17.5E (0.52, 5 débuts), 15.5N 18.5E (1.15, 11 débuts), 16.5N 7.5E (0.63, 6 débuts), 16.5N 14.5E (0.63, 6 débuts), 16.5N 15.5E (1.25, 12 débuts), 16.5N 16.5E (2.29, 22 débuts), 16.5N 17.5E (1.77, 17 débuts), 16.5N 18.5E (0.74, 7 débuts), 17.5N 15.5E (0.42, 4 débuts), 17.5N 18.5E (0.83, 8 débuts), 18.5N 3.5E (0.33, 3 débuts), 18.5N 4.5E (0.54, 5 débuts), 18.5N 5.5E (0.43, 4 débuts), 19.5N 3.5E (0.55, 5 débuts), 19.5N 5.5E (0.43, 4 débuts), 20.5N 3.5E (0.54, 5 débuts), 20.5N 4.5E (0.55, 5 débuts), 20.5N 5.5E (0.33, 3 débuts), 20.5N 6.5E (0.44, 4 débuts), 21.5N 3.5E (0.33, 3 débuts), 21.5N 4.5E (0.44, 4 débuts), 21.5N 5.5E (0.55, 5 débuts), 22.5N 3.5E (0.89, 8 débuts)
+P1 : maximum dans Bodélé + bordure SO ; Djourab : fréquence moyenne 0.14 contre médiane 0.00 (AU-DESSUS)
+
+Seuils de vent (U10 ERA5 maximum de la case ; logistique P = Pmax / (1 + exp(−(U − U0)/s)) ; seuil = U0 − 2 s ; IC 90 % bootstrap jours) :
+  Bodélé (boîte définie avant)                2117 cases-heures,   53 avec début ; Pmax 0.24, U0 13.2, s 1.75 → SEUIL 9.7 m/s [8.1–13.4] ; 10e centile du vent aux débuts 8.3 m/s
+  toutes les cases sources                   10400 cases-heures,  146 avec début ; Pmax 0.25, U0 10.9, s 0.83 → SEUIL 9.2 m/s [9.0–9.6] ; 10e centile du vent aux débuts 8.4 m/s
+  bordure SO de Bodélé (définie après 2b)     3176 cases-heures,   46 avec début ; Pmax 0.29, U0 11.1, s 0.66 → SEUIL 9.7 m/s [9.3–10.5] ; 10e centile du vent aux débuts 9.5 m/s
+P2 : seuil Bodélé 9.7 m/s (prédit 6–9)
+P3 : Spearman fréquence / carte SEVIRI existante = 0.32 (p = 1e-08, 291 cases ; prédit > 0,4)
+Contrôle : part des débuts dont la case-heure compte parmi les occasions (case claire à ≥ 50 % une heure avant) : 100 %

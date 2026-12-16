@@ -1,0 +1,12 @@
+Étape 6A v2 — lien Bodélé → N'Djamena, règles fixées avant les jours hors fenêtres — vents CDS — 11/12/2026
+Cases sources lâchées : 17 ; trajectoires 22304, arrivées à < 300 km : 8680 (39 %)
+
+TEST (jours jamais vus) : 474 jours valides
+  Règle 1 — E1 : Spearman borne basse +0.41 (prédit > 0,4) | borne haute +0.36 ; partielle E1 | N +0.38 (prédit > 0,3) ; N seul +0.19
+  Règle 2 — I2 : Spearman borne basse +0.35 (prédit > 0,3) | borne haute +0.30 ; jours avec I2 > 0 : 328
+  Part de la poussière désertique expliquée par Bodélé (via I2, validation croisée par saison) : borne basse 40 % ; borne haute 21 %
+
+jours des fenêtres (déjà vus) : 171 jours valides
+  Règle 1 — E1 : Spearman borne basse +0.65 (prédit > 0,4) | borne haute +0.64 ; partielle E1 | N +0.56 (prédit > 0,3) ; N seul +0.42
+  Règle 2 — I2 : Spearman borne basse +0.65 (prédit > 0,3) | borne haute +0.59 ; jours avec I2 > 0 : 122
+  Part de la poussière désertique expliquée par Bodélé (via I2, validation croisée par saison) : borne basse 41 % ; borne haute 28 %

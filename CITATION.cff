@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the information below."
+title: "A dust emission scheme for Bodélé (Chad): right sources, wrong amount"
+type: software
+authors:
+  - family-names: "Mahamat"
+    given-names: "Ali Ousmane"
+    orcid: "https://orcid.org/0009-0009-6013-2834"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/Mahamat-A/bodele-dust-scheme"
+keywords:
+  - desert dust
+  - dust emission
+  - Bodélé
+  - Chad
+  - N'Djamena
+  - PM2.5
+  - WRF-Chem
+  - SEVIRI
+abstract: >-
+  A dust emission scheme for the Bodélé Depression built from observations: source map from SEVIRI dust onsets,
+  amount from a MODIS mass budget, standard U³ wind law. It places the sources better than the AFWA and GOCART maps
+  and follows the observed timing, including in a new season, but in WRF-Chem the dust is about ten times too low;
+  about half of the dust reaching N'Djamena arrives from the east. Also corrects the observed desert share of
+  report v1.0.0 (doi:10.5281/zenodo.25018307) to 43–70 % of dry-season PM2.5. Public data.

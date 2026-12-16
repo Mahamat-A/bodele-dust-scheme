@@ -1,0 +1,8 @@
+Stabilité de la carte des sources — A (F4, F5, F6, F8, F10) contre B (F1, F2, F3, F7, F9), jours différents
+S1 Spearman A/B sur 291 cases : +0.61 (prédit > 0,4) → OUI
+S2 case max de B : 16.5 N 16.5 E (A : 16.5 N 16.5 E) → OUI
+S3 cases top 5 de B qui touchent le top 5 de A : 5 / 5 (prédit ≥ 3) → OUI
+S4 Djourab / complexe : A 3 %, B 21 % (prédit < 10 % dans les deux) → NON
+S5 seuil toutes cases sources : A 9.2 [8.6–10.2], B 9.2 [9.0–9.6] m/s ; écart 0.0 (prédit ≤ 1,5) → OUI
+Top 5 A : 16.5N 16.5E, 16.5N 15.5E, 16.5N 17.5E, 15.5N 6.5E, 15.5N 18.5E
+Top 5 B : 16.5N 16.5E, 16.5N 17.5E, 15.5N 15.5E, 16.5N 15.5E, 15.5N 18.5E
