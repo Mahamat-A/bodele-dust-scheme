@@ -36,7 +36,7 @@ a.bar(x + w / 2, m, w, color=OR, label=f"WRF our scheme, C × {K:g}")
 a.bar(x + w / 2, b, w, bottom=m, color=BL, label="WRF dust entering through the boundaries (CAMS)")
 a.set_xticks(x, [f"{t:%d/%m}" for t in j.index], fontsize=8)
 a.set(ylabel="daily PM2.5 (µg/m³)", title=f"a) N'Djamena, window {FEN} ({txt}): desert PM2.5, f = 0.72")
-a.legend(frameon=False, fontsize=8, loc="upper right")
+a.legend(frameon=False, fontsize=8, loc="upper left" if FEN == "F2" else "upper right")  # 19/12 : la tempête du 28/03 (heures saturées) passe sous la légende
 
 a = ax[1]
 a.axvspan(lo6, hi6, color="#e8c89a", alpha=0.6, lw=0, label=f"observed range: {lo6:.0f} – {hi6:.0f} %")

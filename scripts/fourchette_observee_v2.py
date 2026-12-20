@@ -9,7 +9,11 @@ import sys
 from pathlib import Path
 import numpy as np, pandas as pd
 WWM = "--ww-metar" in sys.argv          # variante de sensibilité : temps présent des METAR seuls (ajoutée le 15/12, après le calcul principal)
-SUF = "_wwmetar" if WWM else ""
+# 19/12/2026 (audit A, adopté par l'auteur) : les heures saturées du BAM-1020 sont GARDÉES par défaut (règle « metar ») ;
+# --sans-sat reproduit la fourchette publiée le 15/12 (qc = 0 seul, 43–70 %), sorties suffixées _qc0.
+SAT = None if "--sans-sat" in sys.argv else next((x.split("=")[1] for x in sys.argv if x.startswith("--sat=")), "tempete")
+SATV = float(next((x.split("=")[1] for x in sys.argv if x.startswith("--sat-val=")), 985))  # valeur donnée aux heures saturées (985 = borne basse)
+SUF = ("_wwmetar" if WWM else "") + ("_qc0" if SAT is None else "" if SAT == "tempete" else f"_sat{SAT}") + (f"_sat{SATV:.0f}" if SAT and SATV != 985 else "")
 
 B = Path(__file__).resolve().parents[1]
 FEN = {"F1": ("2021-01-06", "2021-01-19"), "F2": ("2021-03-18", "2021-03-31"), "F3": ("2021-12-19", "2022-01-01"), "F5": ("2022-12-09", "2022-12-22")}
@@ -23,12 +27,26 @@ if WWM: m["ww"] = m.ww.where(m.REPORT_TYPE == "FM-15"); m["ww2"] = m.ww2.where(m
 v = pd.to_numeric(m.VIS.astype(str).str.split(",").str[0], errors="coerce") / 1000
 m["vis_km"] = v.where((v < 999) & (m.REPORT_TYPE == "FM-15"))                      # METAR seuls
 m.loc[m.vis_km >= 9.999, "vis_km"] = 10.0                                          # 9999 m = « ≥ 10 km »
-jour = m[(m.index.hour >= 6) & (m.index.hour <= 18)]
+m["vis_tous"] = v.where(v < 999)                                                    # METAR + SYNOP (contrôle des tempêtes ; le « 10 km » par défaut des SYNOP ne joue pas à ≤ 5 km)
+H0, H1 = map(int, next((x.split("=")[1] for x in sys.argv if x.startswith("--jour=")), "6-18").split("-"))   # sensibilité (audit A-I1, 19/12) : --jour=5-17
+if (H0, H1) != (6, 18): SUF += f"_jour{H0}-{H1}"
+jour = m[(m.index.hour >= H0) & (m.index.hour <= H1)]
 codes = lambda S: (jour.ww.isin(S) | jour.ww2.isin(S)).astype(int).resample("D").max().astype(bool)
 pluie = jour.ww.between(40, 99) & ~jour.ww.isin(STRICT)
 d = pd.DataFrame({"n_metar": jour.vis_km.resample("D").count(), "pous_strict": codes(STRICT), "pous_large": codes(LARGE), "brume": codes(BRUME),
                   "vis_min": jour.vis_km.resample("D").min(), "vis_basse": ((jour.vis_km <= 5) & ~pluie).astype(int).resample("D").max().astype(bool)})
-a = pd.read_csv(B / "donnees/ambassade_pm25_finale.csv", index_col=0, parse_dates=True); a = a[a.qc == 0].pm25.tz_convert(None)
+a = pd.read_csv(B / "donnees/ambassade_pm25_finale.csv", index_col=0, parse_dates=True)
+if SAT:  # Heures marquées par le contrôle qualité, gardées pendant une tempête confirmée (règles fixées le 19/12/2026, APRÈS avoir vu les données) :
+    # « tempete » (défaut, décision de l'auteur 19/12 23h35) : heure saturée (bit 1), pic isolé (bit 4) ou invalide officiel 2021 (bit 8), gardée si un
+    #   METAR OU un SYNOP à ±1 h donne une visibilité ≤ 5 km (les 11 heures saturées sans METAR ont toutes un SYNOP à 0,6–4 km) ; « bloquée » seule (bit 2) exclue ;
+    # « metar » : heures saturées seules, confirmées par un METAR (version de 16h20) ; « toutes » : toutes les heures saturées.
+    sat = (a.qc & 1) > 0
+    garde = ((a.qc & 13) > 0) if SAT == "tempete" else sat.copy()
+    if SAT in ("metar", "tempete"):
+        vm = (m.vis_km if SAT == "metar" else m.vis_tous).dropna(); tt = a.index.tz_convert(None)
+        garde &= np.array([bool(x) and bool((vm[t - pd.Timedelta(hours=1):t + pd.Timedelta(hours=1)] <= 5).any()) for x, t in zip(garde, tt)])
+    a.loc[sat & garde, "pm25"] = SATV; a = a[(a.qc == 0) | garde].pm25.tz_convert(None)
+else: a = a[a.qc == 0].pm25.tz_convert(None)
 d["pm"] = a.resample("D").mean(); d["n_pm"] = a.resample("D").count()
 d = d[d.index.month.isin([11, 12, 1, 2, 3]) & (d.n_pm >= 18) & (d.n_metar >= 6)].copy()
 # borne haute : moyenne et 10e centile du jour LOCAL (comme borne_haute_observee.py)
@@ -36,7 +54,7 @@ al = a.copy(); al.index = al.index + pd.Timedelta(hours=1); jl = al.resample("D"
 st = pd.DataFrame({"pm_local": jl.mean(), "p10": jl.quantile(0.10)}); d = d.join(st)
 
 # choix de S (sans PM) : plus grand entier avec ≥ 3 jours clairs dans chaque mois
-L = [("VARIANTE ww = METAR seuls — " if WWM else "") + "Fourchette observée v2 (METAR seuls pour la visibilité) — règle réparée du 15/12/2026 20h44 (après coup)", f"jours valides : {len(d)}"]
+L = [("VARIANTE ww = METAR seuls — " if WWM else "") + ("ANCIENNE (publiée 15/12) : heures saturées exclues — " if SAT is None else f"Heures marquées gardées en tempête (règle {SAT}, saturées à {SATV:.0f}) — ") + "Fourchette observée v2 (METAR seuls pour la visibilité) — règle réparée du 15/12/2026 20h44 (après coup)", f"jours valides : {len(d)}"]
 choix = None
 for S in range(10, 3, -1):
     n = (~d.brume & (d.vis_min >= S)).groupby(d.index.month).sum().reindex([11, 12, 1, 2, 3], fill_value=0)

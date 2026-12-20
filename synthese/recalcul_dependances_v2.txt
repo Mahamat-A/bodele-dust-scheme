@@ -1,26 +1,26 @@
 Recalcul des résultats dépendant de la fourchette observée (v1 → v2), 15/12/2026
 
 1) Étape 6A v2 — lien Bodélé → N'Djamena, jours de TEST (règles du 10/12 : E1 > 0,4 ; partielle E1|N > 0,3 ; I2 > 0,3)
-  v1 (publiée, défaut B1)    474 j : E1 +0.41 (haute +0.36) ; E1|N +0.38 ; I2 +0.35 (haute +0.30) ; part via I2 40 % (haute 21 %) → règles TENUES
-      E1 par saison (borne basse) : 2020-21 +0.42 ; 2021-22 +0.66 ; 2022-23 +0.47 ; 2023-24 +0.48 ; 2024-25 +0.11
-  v2 principale S6           465 j : E1 +0.36 (haute +0.39) ; E1|N +0.34 ; I2 +0.30 (haute +0.33) ; part via I2 34 % (haute 20 %) → règles PAS TOUTES TENUES
-      E1 par saison (borne basse) : 2020-21 +0.38 ; 2021-22 +0.59 ; 2022-23 +0.45 ; 2023-24 +0.41 ; 2024-25 +0.12
-      novembre seul : E1 +0.08 (120 j) ; borne basse moyenne nov. 16.3 µg/m³ contre déc.–mars 65.6
-  v2 S7                      465 j : E1 +0.37 (haute +0.39) ; E1|N +0.34 ; I2 +0.31 (haute +0.31) ; part via I2 31 % (haute 19 %) → règles PAS TOUTES TENUES
-      E1 par saison (borne basse) : 2020-21 +0.35 ; 2021-22 +0.64 ; 2022-23 +0.44 ; 2023-24 +0.45 ; 2024-25 +0.08
-  v2 ww METAR S6             465 j : E1 +0.34 (haute +0.39) ; E1|N +0.32 ; I2 +0.26 (haute +0.32) ; part via I2 37 % (haute 20 %) → règles PAS TOUTES TENUES
-      E1 par saison (borne basse) : 2020-21 +0.40 ; 2021-22 +0.54 ; 2022-23 +0.46 ; 2023-24 +0.33 ; 2024-25 +0.10
-  v2 ww METAR S7             465 j : E1 +0.35 (haute +0.40) ; E1|N +0.33 ; I2 +0.27 (haute +0.32) ; part via I2 33 % (haute 19 %) → règles PAS TOUTES TENUES
-      E1 par saison (borne basse) : 2020-21 +0.35 ; 2021-22 +0.55 ; 2022-23 +0.47 ; 2023-24 +0.43 ; 2024-25 +0.06
+  v1 (publiée, défaut B1)    465 j : E1 +0.42 (haute +0.36) ; E1|N +0.39 ; I2 +0.35 (haute +0.31) ; part via I2 41 % (haute 21 %) → règles TENUES
+      E1 par saison (borne basse) : 2020-21 +0.42 ; 2021-22 +0.66 ; 2022-23 +0.49 ; 2023-24 +0.48 ; 2024-25 +0.11
+  v2 principale S6           468 j : E1 +0.37 (haute +0.40) ; E1|N +0.34 ; I2 +0.32 (haute +0.34) ; part via I2 37 % (haute 22 %) → règles PAS TOUTES TENUES
+      E1 par saison (borne basse) : 2020-21 +0.40 ; 2021-22 +0.58 ; 2022-23 +0.45 ; 2023-24 +0.44 ; 2024-25 +0.12
+      novembre seul : E1 +0.08 (120 j) ; borne basse moyenne nov. 17.1 µg/m³ contre déc.–mars 73.2
+  v2 S7                      468 j : E1 +0.37 (haute +0.40) ; E1|N +0.34 ; I2 +0.33 (haute +0.33) ; part via I2 33 % (haute 20 %) → règles PAS TOUTES TENUES
+      E1 par saison (borne basse) : 2020-21 +0.37 ; 2021-22 +0.62 ; 2022-23 +0.44 ; 2023-24 +0.48 ; 2024-25 +0.08
+  v2 ww METAR S6             468 j : E1 +0.35 (haute +0.40) ; E1|N +0.32 ; I2 +0.28 (haute +0.33) ; part via I2 40 % (haute 21 %) → règles PAS TOUTES TENUES
+      E1 par saison (borne basse) : 2020-21 +0.42 ; 2021-22 +0.53 ; 2022-23 +0.46 ; 2023-24 +0.35 ; 2024-25 +0.10
+  v2 ww METAR S7             468 j : E1 +0.36 (haute +0.40) ; E1|N +0.33 ; I2 +0.29 (haute +0.33) ; part via I2 36 % (haute 21 %) → règles PAS TOUTES TENUES
+      E1 par saison (borne basse) : 2020-21 +0.37 ; 2021-22 +0.54 ; 2022-23 +0.47 ; 2023-24 +0.45 ; 2024-25 +0.06
 
 2) Origine de la poussière observée (rétrotrajectoires, décembre–mars ; classes reprises de origine_poussiere_observee_{925,850}.csv)
-  925 hPa v1 (publiée, défaut B1)    523 j : Bodélé 49 % (haute 52) ; Est 49 % (haute 45) ; Nord 2 ; SO 1 ; jours « Bodélé » E1 > 0 : 62 contre E1 = 0 : 20 µg/m³
-  925 hPa v2 principale S6           509 j : Bodélé 49 % (haute 52) ; Est 48 % (haute 45) ; Nord 2 ; SO 1 ; jours « Bodélé » E1 > 0 : 66 contre E1 = 0 : 24 µg/m³
-  925 hPa v2 S7                      509 j : Bodélé 50 % (haute 53) ; Est 47 % (haute 45) ; Nord 2 ; SO 1 ; jours « Bodélé » E1 > 0 : 77 contre E1 = 0 : 33 µg/m³
-  925 hPa v2 ww METAR S6             509 j : Bodélé 49 % (haute 52) ; Est 48 % (haute 45) ; Nord 2 ; SO 1 ; jours « Bodélé » E1 > 0 : 60 contre E1 = 0 : 19 µg/m³
-  925 hPa v2 ww METAR S7             509 j : Bodélé 49 % (haute 52) ; Est 48 % (haute 45) ; Nord 2 ; SO 1 ; jours « Bodélé » E1 > 0 : 70 contre E1 = 0 : 27 µg/m³
-  850 hPa v1 (publiée, défaut B1)    523 j : Bodélé 27 % (haute 29) ; Est 68 % (haute 64) ; Nord 2 ; SO 3 ; jours « Bodélé » E1 > 0 : 72 contre E1 = 0 : 22 µg/m³
-  850 hPa v2 principale S6           509 j : Bodélé 27 % (haute 29) ; Est 66 % (haute 64) ; Nord 2 ; SO 3 ; jours « Bodélé » E1 > 0 : 78 contre E1 = 0 : 27 µg/m³
-  850 hPa v2 S7                      509 j : Bodélé 28 % (haute 29) ; Est 65 % (haute 64) ; Nord 2 ; SO 3 ; jours « Bodélé » E1 > 0 : 91 contre E1 = 0 : 37 µg/m³
-  850 hPa v2 ww METAR S6             509 j : Bodélé 27 % (haute 29) ; Est 67 % (haute 64) ; Nord 2 ; SO 3 ; jours « Bodélé » E1 > 0 : 71 contre E1 = 0 : 23 µg/m³
-  850 hPa v2 ww METAR S7             509 j : Bodélé 27 % (haute 29) ; Est 66 % (haute 64) ; Nord 2 ; SO 3 ; jours « Bodélé » E1 > 0 : 82 contre E1 = 0 : 32 µg/m³
+  925 hPa v1 (publiée, défaut B1)    509 j : Bodélé 49 % (haute 52) ; Est 48 % (haute 45) ; Nord 2 ; SO 1 ; jours « Bodélé » E1 > 0 : 62 contre E1 = 0 : 20 µg/m³
+  925 hPa v2 principale S6           515 j : Bodélé 49 % (haute 52) ; Est 48 % (haute 45) ; Nord 3 ; SO 1 ; jours « Bodélé » E1 > 0 : 74 contre E1 = 0 : 24 µg/m³
+  925 hPa v2 S7                      515 j : Bodélé 50 % (haute 52) ; Est 47 % (haute 45) ; Nord 2 ; SO 1 ; jours « Bodélé » E1 > 0 : 86 contre E1 = 0 : 33 µg/m³
+  925 hPa v2 ww METAR S6             515 j : Bodélé 49 % (haute 52) ; Est 48 % (haute 45) ; Nord 3 ; SO 1 ; jours « Bodélé » E1 > 0 : 68 contre E1 = 0 : 19 µg/m³
+  925 hPa v2 ww METAR S7             515 j : Bodélé 49 % (haute 52) ; Est 48 % (haute 45) ; Nord 3 ; SO 1 ; jours « Bodélé » E1 > 0 : 78 contre E1 = 0 : 26 µg/m³
+  850 hPa v1 (publiée, défaut B1)    509 j : Bodélé 27 % (haute 29) ; Est 67 % (haute 64) ; Nord 2 ; SO 3 ; jours « Bodélé » E1 > 0 : 74 contre E1 = 0 : 23 µg/m³
+  850 hPa v2 principale S6           515 j : Bodélé 28 % (haute 29) ; Est 66 % (haute 64) ; Nord 2 ; SO 3 ; jours « Bodélé » E1 > 0 : 89 contre E1 = 0 : 27 µg/m³
+  850 hPa v2 S7                      515 j : Bodélé 29 % (haute 29) ; Est 65 % (haute 64) ; Nord 2 ; SO 3 ; jours « Bodélé » E1 > 0 : 102 contre E1 = 0 : 37 µg/m³
+  850 hPa v2 ww METAR S6             515 j : Bodélé 28 % (haute 29) ; Est 66 % (haute 64) ; Nord 2 ; SO 2 ; jours « Bodélé » E1 > 0 : 82 contre E1 = 0 : 23 µg/m³
+  850 hPa v2 ww METAR S7             515 j : Bodélé 28 % (haute 29) ; Est 66 % (haute 64) ; Nord 2 ; SO 2 ; jours « Bodélé » E1 > 0 : 93 contre E1 = 0 : 32 µg/m³

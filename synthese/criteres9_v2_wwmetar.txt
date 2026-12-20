@@ -13,19 +13,19 @@ VARIANTE ww = METAR seuls — Critères 9 avec la fourchette observée v2 (aprè
   J3 ×9,8 (recalculé)    [jours valides]   16 /   20 /   27  →  S6 RÉUSSI   S7 RÉUSSI   S8 RÉUSSI
   J3 ×6,9 (écrit)        [toutes heures]   11 /   14 /   19  →  S6 échec    S7 échec    S8 échec
   J3 ×6,9 (écrit)        [jours valides]   13 /   16 /   22  →  S6 RÉUSSI   S7 RÉUSSI   S8 RÉUSSI
-=== F2 (2021-03-18 → 2021-03-31) — fourchettes v2 : S6 54–79 % ; S7 62–82 % ; S8 69–88 %   (v1 : voir combinaison_bords.md)
+=== F2 (2021-03-18 → 2021-03-31) — fourchettes v2 : S6 64–86 % ; S7 72–87 % ; S8 78–91 %   (v1 : voir combinaison_bords.md)
   J0 bords seuls         [toutes heures]    8 /   10 /   14  →  S6 échec    S7 échec    S8 échec
-  J0 bords seuls         [jours valides]    9 /   12 /   16  →  S6 échec    S7 échec    S8 échec
+  J0 bords seuls         [jours valides]    8 /   10 /   14  →  S6 échec    S7 échec    S8 échec
   J1 C tel quel          [toutes heures]   10 /   12 /   17  →  S6 échec    S7 échec    S8 échec
-  J1 C tel quel          [jours valides]   10 /   13 /   18  →  S6 échec    S7 échec    S8 échec
+  J1 C tel quel          [jours valides]   10 /   12 /   17  →  S6 échec    S7 échec    S8 échec
   J2 ×6.8 (recalculé)    [toutes heures]   20 /   25 /   33  →  S6 échec    S7 échec    S8 échec
-  J2 ×6.8 (recalculé)    [jours valides]   17 /   22 /   29  →  S6 échec    S7 échec    S8 échec
+  J2 ×6.8 (recalculé)    [jours valides]   20 /   25 /   33  →  S6 échec    S7 échec    S8 échec
   J2 ×4.8 (écrit)        [toutes heures]   16 /   20 /   28  →  S6 échec    S7 échec    S8 échec
-  J2 ×4.8 (écrit)        [jours valides]   15 /   19 /   25  →  S6 échec    S7 échec    S8 échec
+  J2 ×4.8 (écrit)        [jours valides]   16 /   20 /   28  →  S6 échec    S7 échec    S8 échec
   J3 ×9,8 (recalculé)    [toutes heures]   25 /   31 /   42  →  S6 échec    S7 échec    S8 échec
-  J3 ×9,8 (recalculé)    [jours valides]   20 /   26 /   35  →  S6 échec    S7 échec    S8 échec
+  J3 ×9,8 (recalculé)    [jours valides]   25 /   31 /   42  →  S6 échec    S7 échec    S8 échec
   J3 ×6,9 (écrit)        [toutes heures]   20 /   25 /   34  →  S6 échec    S7 échec    S8 échec
-  J3 ×6,9 (écrit)        [jours valides]   17 /   22 /   29  →  S6 échec    S7 échec    S8 échec
+  J3 ×6,9 (écrit)        [jours valides]   20 /   25 /   34  →  S6 échec    S7 échec    S8 échec
 === F3 (2021-12-19 → 2022-01-01) — fourchettes v2 : S6 36–56 % ; S7 36–58 % ; S8 nan–76 %   (v1 : voir combinaison_bords.md)
   J0 bords seuls         [toutes heures]    4 /    5 /    7  →  S6 échec    S7 échec    S8 indéfini
   J0 bords seuls         [jours valides]    4 /    6 /    8  →  S6 échec    S7 échec    S8 indéfini
@@ -54,6 +54,6 @@ Règle « J3 réussit sur ≥ 2 fenêtres sur 3 » (écrite le 13/12 ; facteurs 
   J3 ×6,9 (écrit)      [jours valides] S7 : F1 RÉUSSI, F2 échec, F3 RÉUSSI → 2/3
   J3 ×6,9 (écrit)      [jours valides] S8 : F1 RÉUSSI, F2 échec, F3 indéfini → 1/3 (indéfini en partie)
 
-=== v3 F2 (AFWA, publié dans la v1.0.0) — fourchettes v2 : S6 54–79 % ; S7 62–82 % ; S8 69–88 %
+=== v3 F2 (AFWA, publié dans la v1.0.0) — fourchettes v2 : S6 64–86 % ; S7 72–87 % ; S8 78–91 %
   α publié 239,85 (ancienne optique)     47 / 60 / 81 %  →  S6 RÉUSSI  S7 RÉUSSI  S8 RÉUSSI
   α recalé avec l'optique de Kok 343,5   68 / 86 / 116 %  →  S6 RÉUSSI  S7 RÉUSSI  S8 RÉUSSI

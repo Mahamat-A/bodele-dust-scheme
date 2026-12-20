@@ -13,7 +13,8 @@ def rng(a, b): x = g6[a:b]; return 100 * x.desert_bas.sum() / x.pm.sum(), 100 * 
 # 1) étape 7
 F = ["F1 clean\nJan 2021", "F2 dusty\nMar 2021", "F3 clean\nDec 2021"]
 obs = [rng("2021-01-06", "2021-01-19"), rng("2021-03-18", "2021-03-31"), rng("2021-12-19", "2022-01-01")]
-v2 = [(37, 46, 62), (38, 48, 65), (75, 94, 127)]; ma = [(0.82, 1.04, 1.40), (1.7, 2.1, 2.8), (2.85, 3.59, 4.84)]; R = [9.8, 6.8, 14.3]
+# 19/12/2026 : F2 recalculé sur les mêmes heures que la fourchette (heures de tempête comprises ; synthese/parts_wrf_memes_heures.txt)
+v2 = [(37, 46, 62), (36.5, 46.1, 62.2), (75, 94, 127)]; ma = [(0.82, 1.04, 1.40), (1.9, 2.4, 3.2), (2.85, 3.59, 4.84)]; R = [9.8, 6.8, 14.3]
 fig, ax = plt.subplots(figsize=(9.5, 5))
 for i in range(3):
     ax.add_patch(plt.Rectangle((i - 0.38, obs[i][0]), 0.76, obs[i][1] - obs[i][0], color="#cfcfcf", zorder=0, label="observed range (corrected)" if i == 0 else None))

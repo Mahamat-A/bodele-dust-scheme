@@ -1,0 +1,14 @@
+Heures marquées gardées en tempête : 134 (dont saturées 110) sur 198 marquées
+
+[qc0] 34775 heures ; jours ≥ 18 h : 1436
+  moyenne 89.8 µg/m³ ; médiane horaire 50 ; saison sèche (nov.–avr.) 130.4 ; saison des pluies (juin–sept.) 26.0
+  moyennes mensuelles : 1:139, 2:155, 3:156, 4:132, 5:96, 6:46, 7:20, 8:20, 9:24, 10:68, 11:74, 12:127
+  jours > 15 µg/m³ : 95 % ; > 45 : 66 %
+  CAMS EAC4 : 11579 heures communes ; obs 90 contre CAMS 54 µg/m³ → -40 % ; r horaire 0.55 ; r journalier 0.74
+
+[tempete] 34909 heures ; jours ≥ 18 h : 1443
+  moyenne 93.0 µg/m³ ; médiane horaire 50 ; saison sèche (nov.–avr.) 135.8 ; saison des pluies (juin–sept.) 26.1
+  moyennes mensuelles : 1:144, 2:164, 3:166, 4:133, 5:97, 6:46, 7:20, 8:20, 9:24, 10:69, 11:75, 12:131
+  jours > 15 µg/m³ : 95 % ; > 45 : 66 %
+  CAMS EAC4 : 11620 heures communes ; obs 93 contre CAMS 55 µg/m³ → -41 % ; r horaire 0.57 ; r journalier 0.76
+

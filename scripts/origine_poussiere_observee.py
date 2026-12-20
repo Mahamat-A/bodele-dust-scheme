@@ -62,10 +62,10 @@ def retro(lev, t0):
     return k, c
 
 
-obs = pd.read_csv(B / "synthese/part_desertique_observee_jours.csv", index_col=0, parse_dates=True)
-hau = pd.read_csv(B / "synthese/borne_haute_observee_jours.csv", index_col=0, parse_dates=True)
+# 19/12/2026 (audit B3 / C-B1) : jours et bornes de la fourchette observée ACTUELLE (v2), et non plus la v1.
+fv2 = pd.read_csv(B / "synthese/fourchette_v2_jours_S6.csv", index_col=0, parse_dates=True)
 lien = pd.read_csv(B / "synthese/lien_ndjamena_v2.csv", index_col=0, parse_dates=True)
-J = pd.DataFrame({"bas": obs.desert_large, "haut": hau.desert_haut}).join(lien[["E1"]], how="left")
+J = pd.DataFrame({"bas": fv2.desert_bas, "haut": fv2.desert_haut}).join(lien[["E1"]], how="left")
 res, chemins = {}, {lev: {k: [] for k in CLASSES} for lev in (925, 850)}
 for lev in (925, 850):
     rows = []

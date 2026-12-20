@@ -1,0 +1,36 @@
+Part désertique WRF et observée sur les mêmes heures (heures de tempête comprises) — f = 0,57 / 0,72 / 0,97
+
+=== F1 (2021-01-06 → 2021-01-19) : fourchette observée S6 34–66 % ; 330 heures appariées, dont 0 à 985 µg/m³
+  notre schéma seul (C tel quel)   heures qc = 0 : 0.8 / 1.0 / 1.4 %  |  mêmes heures que la fourchette : 0.8 / 1.0 / 1.4 %
+  AFWA (montage de la v1.0.0)      heures qc = 0 : 36.6 / 46.2 / 62.2 %  |  mêmes heures que la fourchette : 36.6 / 46.2 / 62.2 %
+  corrélation journalière notre schéma / mesure (définition d'analyse_fenetre.py), heures qc = 0 : 0.04
+  corrélation journalière notre schéma / mesure (définition d'analyse_fenetre.py), heures mêmes heures que la fourchette : 0.04
+  [toutes heures] bords seuls (sans émission)    5.5 /   6.9 /   9.4 %  → échec
+  [toutes heures] + bords, C tel quel            6.3 /   8.0 /  10.8 %  → échec
+  [toutes heures] + bords, C × 9,8              13.6 /  17.2 /  23.1 %  → échec
+  [jours valides] bords seuls (sans émission)    6.2 /   7.9 /  10.6 %  → échec
+  [jours valides] + bords, C tel quel            7.2 /   9.1 /  12.2 %  → échec
+  [jours valides] + bords, C × 9,8              15.6 /  19.7 /  26.5 %  → échec
+=== F2 (2021-03-18 → 2021-03-31) : fourchette observée S6 64–83 % ; 324 heures appariées, dont 15 à 985 µg/m³
+  notre schéma seul (C tel quel)   heures qc = 0 : 1.7 / 2.1 / 2.8 %  |  mêmes heures que la fourchette : 1.9 / 2.4 / 3.2 %
+  AFWA (montage de la v1.0.0)      heures qc = 0 : 37.9 / 47.9 / 64.6 %  |  mêmes heures que la fourchette : 36.5 / 46.1 / 62.2 %
+  corrélation journalière notre schéma / mesure (définition d'analyse_fenetre.py), heures qc = 0 : 0.84
+  corrélation journalière notre schéma / mesure (définition d'analyse_fenetre.py), heures mêmes heures que la fourchette : 0.84
+  28/03/2021 (20 h) : C × 9,8 + bords, f = 0,72 : 326 µg/m³ ; observé (PM2.5 total) 761
+  [toutes heures] bords seuls (sans émission)    7.1 /   9.0 /  12.2 %  → échec
+  [toutes heures] + bords, C tel quel            9.0 /  11.4 /  15.4 %  → échec
+  [toutes heures] + bords, C × 9,8              25.5 /  32.3 /  43.5 %  → échec
+  [jours valides] bords seuls (sans émission)    7.1 /   9.0 /  12.2 %  → échec
+  [jours valides] + bords, C tel quel            9.0 /  11.4 /  15.4 %  → échec
+  [jours valides] + bords, C × 9,8              25.5 /  32.3 /  43.5 %  → échec
+=== F3 (2021-12-19 → 2022-01-01) : fourchette observée S6 38–57 % ; 334 heures appariées, dont 0 à 985 µg/m³
+  notre schéma seul (C tel quel)   heures qc = 0 : 2.8 / 3.6 / 4.8 %  |  mêmes heures que la fourchette : 2.8 / 3.6 / 4.8 %
+  AFWA (montage de la v1.0.0)      heures qc = 0 : 74.5 / 94.1 / 126.8 %  |  mêmes heures que la fourchette : 74.5 / 94.1 / 126.8 %
+  corrélation journalière notre schéma / mesure (définition d'analyse_fenetre.py), heures qc = 0 : 0.82
+  corrélation journalière notre schéma / mesure (définition d'analyse_fenetre.py), heures mêmes heures que la fourchette : 0.82
+  [toutes heures] bords seuls (sans émission)    4.3 /   5.5 /   7.4 %  → échec
+  [toutes heures] + bords, C tel quel            7.2 /   9.1 /  12.2 %  → échec
+  [toutes heures] + bords, C × 9,8              32.2 /  40.7 /  54.9 %  → RÉUSSI
+  [jours valides] bords seuls (sans émission)    4.4 /   5.6 /   7.6 %  → échec
+  [jours valides] + bords, C tel quel            7.4 /   9.3 /  12.6 %  → échec
+  [jours valides] + bords, C × 9,8              33.4 /  42.1 /  56.8 %  → RÉUSSI

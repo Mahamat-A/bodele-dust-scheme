@@ -85,7 +85,10 @@ for fn, (nom, deb, fin) in FEN.items():
                          "bas_200m_debut": serie[a][4], "haut_pbl_debut": serie[a][5], "bas_200m_milieu": serie[a + pd.Timedelta(hours=6)][4],
                          "haut_pbl_milieu": serie[a + pd.Timedelta(hours=6)][5], "bas_200m_fin": serie[b][4], "haut_pbl_fin": serie[b][5]})
     print(fn, "fait", flush=True)
-df = pd.DataFrame(rows); df.to_csv(B / "synthese/bilan_nuit.csv", index=False)
+df = pd.DataFrame(rows)
+if df.empty:   # sorties WRF absentes (dépôt sans wrfout) : ne pas écraser la table publiée (audit C-m8, 19/12/2026)
+    raise SystemExit("No wrfout_d02 files found: synthese/bilan_nuit.csv left unchanged.")
+df.to_csv(B / "synthese/bilan_nuit.csv", index=False)
 L = ["Diagnostic « la nuit » — boîte Bodélé (d02), sommes sur les périodes de la fenêtre, en % de la masse présente au début", ""]
 for fn in FEN:
     for per in ("nuit", "jour"):

@@ -6,7 +6,8 @@
   9.2 m/s for ERA5) and the top-layer soil moisture is ≤ 0.10 m³/m³.
   The AFWA vegetation, roughness, soil-type and snow masks are not applied; only the water mask is kept.
   The patch also contains a one-line change to the AFWA β formula from report v1.0.0; it is inactive here,
-  because `source_dust` is no longer called. Comments in the patch refer to a local note that is summarised in this file.
+  because `source_dust` is no longer called. It is not a bug fix: the WRF code follows the form of Marticorena and Bergametti (1995),
+  and it is the formula printed in LeGrand et al. (2019) that differs from it; the comment "LeGrand 2019" in the patch refers to that printed formula. Comments in the patch refer to a local note that is summarised in this file.
 - **Source map S** — written into the EROD field (bin 1; bins 2–3 set to 0) of `wrfinput_d01` and `wrfinput_d02` after
   `real.exe`, with `scripts/appliquer_erod_maison.py`, from `synthese/carte_sources_1deg_A5fen.npy` (map A).
 - **Amount C** — passed through the namelist parameter `dust_alpha` (C = `dust_alpha` × 10⁻¹¹; 2.74 here).

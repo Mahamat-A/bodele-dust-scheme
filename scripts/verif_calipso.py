@@ -96,7 +96,7 @@ for f in sorted(glob.glob(str(B / "donnees/calipso/*.hdf"))):
         w = wrf_ext(run, t[n], la[n], lo[n])
         if w is None:
             continue
-        w = 9.8 * w + (wrf_ext(rb, t[n], la[n], lo[n]) if rb.exists() else 0)
+        w = 9.8 * w + (wrf_ext(rb, t[n], la[n], lo[n]) if (fn == "F3" and rb.exists()) else 0)   # bords en F3 seulement, comme la figure 13 publiée (audit C-m7)
         ca = cams_ext(cams[fn], t[n], la[n], lo[n], sfc[n])
         if ca is None:
             continue

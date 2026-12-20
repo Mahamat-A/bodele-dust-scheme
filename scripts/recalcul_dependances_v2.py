@@ -16,11 +16,15 @@ def part_cv(S_, col):
         tr, te = S_.saison != s, S_.saison == s; a, b = np.polyfit(S_.I2[tr], S_[col][tr], 1); pred[te] = a * S_.I2[te]
     return 100 * pred.mean() / S_[col].mean()
 lien = pd.read_csv(S / "lien_ndjamena_v2.csv", index_col=0, parse_dates=True)
+V1 = pd.DataFrame({"obs_bas": pd.read_csv(S / "part_desertique_observee_jours.csv", parse_dates=["t"]).set_index("t").desert_large,
+                   "obs_haut": pd.read_csv(S / "borne_haute_observee_jours.csv", parse_dates=["t"]).set_index("t").desert_haut}).dropna()
 VAR = {"v1 (publiée, défaut B1)": None, "v2 principale S6": "S6", "v2 S7": "S7", "v2 ww METAR S6": "S6_wwmetar", "v2 ww METAR S7": "S7_wwmetar"}
 L = ["Recalcul des résultats dépendant de la fourchette observée (v1 → v2), 15/12/2026", ""]
 L.append("1) Étape 6A v2 — lien Bodélé → N'Djamena, jours de TEST (règles du 10/12 : E1 > 0,4 ; partielle E1|N > 0,3 ; I2 > 0,3)")
 for nom, v in VAR.items():
     D = lien.copy()
+    if not v:   # 19/12/2026 : la table du lien porte désormais la fourchette v2 ; la v1 est relue dans ses propres fichiers
+        D = D.drop(columns=["obs_bas", "obs_haut"]).join(V1, how="inner")
     if v:
         g = pd.read_csv(S / f"fourchette_v2_jours_{v}.csv", index_col=0, parse_dates=True)
         D = D.join(g[["desert_bas", "desert_haut"]], how="inner"); D["obs_bas"], D["obs_haut"] = D.desert_bas, D.desert_haut
@@ -42,7 +46,7 @@ for lev in (925, 850):
             g = pd.read_csv(S / f"fourchette_v2_jours_{v}.csv", index_col=0, parse_dates=True); x = o.join(g[["desert_bas", "desert_haut"]], how="inner").dropna(subset=["desert_bas"])
             bas, hau = x.desert_bas, x.desert_haut
         else:
-            x = o.dropna(subset=["bas"]); bas, hau = x.bas, x.haut
+            x = o.drop(columns=["bas", "haut"]).join(V1.rename(columns={"obs_bas": "bas", "obs_haut": "haut"}), how="inner").dropna(subset=["bas"]); bas, hau = x.bas, x.haut
         parts = {c: 100 * (x[c] * bas).sum() / bas.sum() for c in ("Bodélé", "Est", "Nord", "Sud-Ouest")}
         ph = {c: 100 * (x[c] * hau).sum() / hau.sum() for c in ("Bodélé", "Est")}
         bod = x[x["Bodélé"] >= 0.75]; m1, m0 = bas[bod.index][bod.E1 > 0].mean(), bas[bod.index][bod.E1 == 0].mean()
