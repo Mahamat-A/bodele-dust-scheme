@@ -1,4 +1,4 @@
-Test du schéma figé sur la saison 2025-26 — 11/12/2026 — vents CDS
+Test du schéma figé sur la saison 2025-26 — 22/12/2026 — vents CDS
 
 Q2 ERA5 : 1208 échéances de surface (attendu 1208), doublons 0, de 2025-11-01 00:00:00 à 2026-03-31 21:00:00 ; vent 925 : 1208, 850 : 1208
    boîte de Bodélé : Umax moyen 7.76 m/s (5 saisons : 8,16–8,91) ; part > Ut 0.071 (0,082–0,133) ; swvl1 0.0039 (≈ 0,006–0,008)
@@ -14,11 +14,11 @@ TEST 2025-26, décembre–mars : 116 jours valides
   (description) novembre 2025, sans règle : 29 jours, Spearman(E1, −vis_min) +0.13
 
 RÉFÉRENCES (5 saisons connues, même observation GHCNh, décembre–mars, tous les jours) : T1 / T2 / T3
-  2020-21 (93 j) : +0.40 / +0.37 / +0.44
-  2021-22 (112 j) : +0.63 / +0.59 / +0.56
-  2022-23 (114 j) : +0.55 / +0.52 / +0.40
-  2023-24 (100 j) : +0.43 / +0.37 / +0.50
-  2024-25 (104 j) : +0.17 / +0.14 / +0.10
-  5 saisons réunies (523 j) : +0.46 / +0.40 / +0.44
+  2020-21 (96 j) : +0.45 / +0.40 / +0.48
+  2021-22 (108 j) : +0.58 / +0.55 / +0.56
+  2022-23 (107 j) : +0.56 / +0.53 / +0.40
+  2023-24 (100 j) : +0.45 / +0.38 / +0.50
+  2024-25 (103 j) : +0.15 / +0.13 / +0.08
+  5 saisons réunies (514 j) : +0.46 / +0.40 / +0.45
 
 Faya 2025-26 (description, déc–mars, 82 jours) : poussière les jours E ≥ médiane des E > 0 : 0.72 ; jours E = 0 : 0.15

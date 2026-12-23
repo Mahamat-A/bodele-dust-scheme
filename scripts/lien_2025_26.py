@@ -1,5 +1,5 @@
 """Test du schéma FIGÉ sur une saison jamais vue : 2025-26 (11/12/2026). Règles écrites avant : PLAN_SUITE.md (« Test sur une saison jamais vue »).
-Le cœur du calcul (E1, N, I2) est COPIÉ SANS CHANGEMENT de lien_ndjamena_v2.py ; seuls les fichiers ERA5 lus changent (era5/saison_2025-26).
+Le cœur du calcul (E1, N, I2) est COPIÉ SANS CHANGEMENT de lien_ndjamena_v2.py (= lien_ndjamena_v3.py) ; seuls les fichiers ERA5 lus changent (era5/saison_2025-26).
 Observation : METAR GHCNh de N'Djamena (pas de PM2.5 après mars 2025).  -> synthese/lien_2025_26.txt, .csv, fig_lien_2025_26.png"""
 import sys
 import glob
@@ -152,7 +152,7 @@ q = pd.qcut(T.E1.rank(method="first"), 3, labels=["bas", "moyen", "haut"])
 L.append("  (description) part des jours de poussière par tiers de E1 : " + ", ".join(f"{k} {T.pous[q == k].mean():.2f}" for k in ["bas", "moyen", "haut"]))
 L.append(f"  (description) novembre 2025, sans règle : {len(Nv)} jours, Spearman(E1, −vis_min) {rs(Nv.E1, Nv.mvis):+.2f}")
 # --- références : 5 saisons, même observation GHCNh, décembre–mars
-V = pd.read_csv(B / "synthese/lien_ndjamena_v2.csv", parse_dates=["t"]).set_index("t")[["E1", "N", "I2", "saison", "test"]]
+V = pd.read_csv(B / "synthese/lien_ndjamena_v3.csv", parse_dates=["t"]).set_index("t")[["E1", "N", "I2", "saison", "test"]]
 R = V.join(g[["mvis", "pous"]], how="inner"); R = R[R.index.month != 11]
 L += ["", "RÉFÉRENCES (5 saisons connues, même observation GHCNh, décembre–mars, tous les jours) : T1 / T2 / T3"]
 ref = {}

@@ -1,4 +1,4 @@
-> Public copy of the author's working log (in French), December 2026. The rules of each test were written here, dated, before the calculation. Passages about private correspondence were removed (four places); on 22 December 2026, the author's quoted words and practical notes (computer, schedule, internal remarks) were removed or replaced by neutral wording (about fifty places). No rule, test date or result was changed.
+> Public copy of the author's working log (in French), December 2026. The rules of each test were written here, dated, before the calculation. Passages about private correspondence were removed (four places); on 22 December 2026, the author's quoted words and practical notes (computer, schedule, internal remarks) were removed or replaced by neutral wording (about fifty places). No rule, test date or result was changed up to 16 December 2026. The later entries are replaced by a summary, at the end.
 
 # Plan de suite — WRF-Chem poussière N'Djamena (mis à jour le 04/12/2026)
 
@@ -1696,3 +1696,23 @@ tests hors ligne (schema_hors_ligne.txt), jumeau et C physique (PLAN_SUITE). Cor
   Rapports propres complétés : seuil WRF 9,9 m/s (section 7) et sol sec ≤ 0,10 m³/m³ (section 4), vérifiés dans le code du modèle.
   EN SUSPENS : inclure ou non PLAN_SUITE.md (cité par le rapport) ; CITATION v1.0.1 à la release.
 - 16/12/2026 09h08 — Décision de l'auteur : PLAN_SUITE.md est inclus dans le dépôt bodele-dust-scheme, en copie publique sans les passages sur la correspondance privée (en-tête de la copie : ce qui est retiré).
+
+## Décembre 2026, versions 1.0.1 et 2.0.0 (résumé ajouté à la copie publique)
+- 19/12/2026 — Audit indépendant de la version 1.0.0. Heures de tempête gardées (heure marquée + visibilité ≤ 5 km à l'aéroport à ±1 h) ; série horaire de l'ambassade recalée ; fourchette 43–70 → 46–71 %.
+  Le contrôle GHCNh contre ISD (Q1), écrit avant le test 2025-26 et oublié, est fait : r = 0,97 et 99 % d'accord quand les deux archives sont lues de la même façon ; 0,68 et 79 % contre les METAR seuls (règle : 0,9 et 90 %).
+- 20/12/2026 — Version 1.0.1 publiée.
+- 22/12/2026 — Règle de la fourchette observée v3, écrite avant le calcul v3 mais après avoir vu les chiffres d'un audit (35–66 % et 39–68 %) :
+  jour de poussière = code de poussière ou visibilité METAR ≤ 5 km sans pluie, entre 09 et 16 UTC ; borne basse = excédent sur la médiane des autres jours à ±15 jours ;
+  borne haute = plancher local tiré des jours clairs de 06 à 18 UTC (visibilité ≥ 6 km). Résultat : 35–71 % (34,6–70,6 ; 639 jours, 272 jours de poussière). Remplace 46–71 %.
+- 22/12/2026 — L'horloge de la série de l'ambassade est refaite (le recalage du 19/12 était faux) : AirNow donne le début de l'heure en GMT, OpenAQ change d'heure plusieurs fois.
+- 22/12/2026 — Facteur aérodynamique haut 0,86 au lieu de 0,97 (cohérent avec la distribution de tailles de l'optique).
+- 22/12/2026 — Conséquences pour ce rapport. Émission E1, vent N, indice I2 et rétrotrajectoires recalculés : identiques. Avec la nouvelle définition des jours, les trois règles du lien sont remplies
+  (+0,45 ; +0,40 ; +0,43), mais pas avec les METAR seuls (+0,30 ; +0,25 ; +0,32) ni avec la poussière vue à toute heure (+0,37 ; +0,34 ; +0,32) → « non établi », selon la règle du 15/12
+  (si le verdict change d'une variante à l'autre, on le dit non établi). Test des bords (J3) : F1 et F3 dans la fourchette, F2 non ; F1 (4–63 %) n'est pas informative → « non établi » aussi.
+- 22/12/2026 — Le nom « Djourab », utilisé dans ce journal pour la boîte 17,8–20 N, 17–21 E, est faux : c'est la zone au nord de Faya-Largeau.
+- 22/12/2026 — Saison 2025-26 relue avec les dépêches de 09 à 16 UTC (contrôle ajouté après coup ; cette saison n'a pas servi à choisir la mi-journée) : +0,45 / +0,39 / +0,39 au lieu de +0,31 / +0,29 / +0,34 ;
+  poussière à midi 28 / 32 / 77 % des jours selon le tiers de l'émission de la veille. Verdict du lien inchangé (non établi).
+- 22/12/2026 — Relecture indépendante de la version 2.0.0, avant publication ; chaque point revérifié. Règles M1 à M4 du 11/12 mises en tableau ; M1 complétée : le second contraste (Bodélé / nord de Faya) n'avait jamais été calculé :
+  1 fenêtre sur 3 puis 0 sur 3 → non tenue. AFWA place les jours aussi bien que nous (0,88 et 0,85 contre 0,84 et 0,83). Au-dessus de la source : 10 à 15 fois trop peu contre CALIPSO de jour, 16 à 47 fois contre MODIS (le « ≈ 10 fois » du 12/12 datait d'avant l'optique du 13/12).
+- 22/12/2026 — Origine de l'air à 925 hPa : le partage Bodélé / est (49 / 48 %) n'est pas solide. Limite est de la boîte à 20 / 20,5 / 21 E : 68 / 79 / 86 % pour Bodélé ; point d'arrivée déplacé de 0,5° : 34 à 69 % ; centre de la dépression seul : 11 %.
+  « La moitié vient de l'est » est retiré. Le lien E1 – poussière est au moins aussi fort les jours où l'air ne passe pas par Bodélé (+0,63 et +0,51 contre +0,37) : il ne prouve pas un transport.

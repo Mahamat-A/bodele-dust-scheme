@@ -1,5 +1,5 @@
 """Étape 7 (11/12/2026) : écrit la carte S du schéma maison dans EROD de wrfinput_d01 / d02 (modifie sur place).
-S est calculé EXACTEMENT comme dans le schéma figé (calage_amplitude.py, lien_ndjamena_v2.py) :
+S est calculé EXACTEMENT comme dans le schéma figé (calage_amplitude.py, lien_ndjamena_v3.py) :
   freq = nan_to_num(carte_sources_1deg_A5fen.npy) (cases vides = 0), 0 hors de 10–23 N / 3–26 E ;
   K = moyenne des valeurs > 0 de freq sur la grille ERA5 0,25° (28→0 N, 0→32 E) ; S = freq / K.
 Sur la grille WRF : S de la case de 1° contenant le centre de la maille. EROD classe 1 = S, classes 2 et 3 = 0.

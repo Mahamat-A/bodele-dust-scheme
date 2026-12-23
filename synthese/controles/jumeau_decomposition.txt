@@ -1,0 +1,19 @@
+Twin test: where does the underestimate come from? Box 15.5-18 N, 14.5-19.5 E, d01, every 3 h (kt over the window)
+
+F1 (112 times) : emission 216 kt ; exact outflow 200 kt = 93 % ; outflow with the wind of the method 160 kt = 74 % ; expected deposition 40 kt = 19 % ; change of the mass in the box +2 kt
+   at 09 and 12 UTC only : emission 204 kt ; exact outflow 27 % ; with the wind of the method 22 %
+   slope used by the twin test, 09 and 12 UTC : exact outflow 0.215 ; wind of the method 0.177 (R_mass of jumeau_bilan.txt)
+   by hour (UTC), emission kt      : 00 0 ; 03 0 ; 06 1 ; 09 121 ; 12 83 ; 15 11 ; 18 0 ; 21 1
+   by hour (UTC), exact outflow kt : 00 4 ; 03 0 ; 06 -0 ; 09 17 ; 12 39 ; 15 62 ; 18 59 ; 21 20
+
+F2 (112 times) : emission 1554 kt ; exact outflow 1216 kt = 78 % ; outflow with the wind of the method 687 kt = 44 % ; expected deposition 196 kt = 13 % ; change of the mass in the box +0 kt
+   at 09 and 12 UTC only : emission 941 kt ; exact outflow 59 % ; with the wind of the method 33 %
+   slope used by the twin test, 09 and 12 UTC : exact outflow 0.529 ; wind of the method 0.259 (R_mass of jumeau_bilan.txt)
+   by hour (UTC), emission kt      : 00 48 ; 03 51 ; 06 343 ; 09 609 ; 12 332 ; 15 165 ; 18 0 ; 21 6
+   by hour (UTC), exact outflow kt : 00 18 ; 03 33 ; 06 56 ; 09 239 ; 12 312 ; 15 299 ; 18 203 ; 21 56
+
+F3 (112 times) : emission 181 kt ; exact outflow 160 kt = 89 % ; outflow with the wind of the method 61 kt = 34 % ; expected deposition 34 kt = 19 % ; change of the mass in the box +2 kt
+   at 09 and 12 UTC only : emission 164 kt ; exact outflow 47 % ; with the wind of the method 17 %
+   slope used by the twin test, 09 and 12 UTC : exact outflow 0.333 ; wind of the method 0.123 (R_mass of jumeau_bilan.txt)
+   by hour (UTC), emission kt      : 00 0 ; 03 0 ; 06 7 ; 09 125 ; 12 39 ; 15 10 ; 18 0 ; 21 0
+   by hour (UTC), exact outflow kt : 00 1 ; 03 0 ; 06 0 ; 09 31 ; 12 46 ; 15 43 ; 18 31 ; 21 7

@@ -1,0 +1,3 @@
+dust seen at midday        467 d, 308 without observed dust : E1 +0.45 ; ceiling +0.85 ; ratio 0.52
+same, METAR reports only   467 d, 391 without observed dust : E1 +0.30 ; ceiling +0.65 ; ratio 0.46
+dust seen 06-18 UTC        467 d, 182 without observed dust : E1 +0.37 ; ceiling +0.98 ; ratio 0.38

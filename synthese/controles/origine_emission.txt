@@ -1,0 +1,5 @@
+Observed dust (lower / upper limit, ug/m3) when Bodele emitted the day before (E1 > 0) or not (E1 = 0), by origin of the air, December-March
+925 hPa, air from Bodele area  254 d : E1 > 0 156 d, dust 62 / 108, dust days 48 % ; E1 = 0 98 d, dust 9 / 59, dust days 22 %
+925 hPa, air from east of it   187 d : E1 > 0 153 d, dust 88 / 141, dust days 63 % ; E1 = 0 34 d, dust 5 / 65, dust days 12 %
+850 hPa, air from Bodele area  149 d : E1 > 0 83 d, dust 75 / 124, dust days 54 % ; E1 = 0 66 d, dust 13 / 66, dust days 26 %
+850 hPa, air from east of it   292 d : E1 > 0 238 d, dust 80 / 131, dust days 58 % ; E1 = 0 54 d, dust 5 / 60, dust days 13 %

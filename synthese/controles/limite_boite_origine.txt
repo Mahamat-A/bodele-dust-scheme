@@ -1,0 +1,25 @@
+Origin of the air and edge of the Bodele box, December-March, 514 days, share of the observed dust (lower limit)
+
+925 hPa ; five arrival points: N'Djamena / 0.5 degree N / S / E / W
+   15.5-18N 14.5-19.5E (report)                   crosses the box 49 / 65 / 44 / 34 / 69 % ; other air ending east of 19E 47 / 32 / 52 / 62 / 28 %
+   same, to 20E                                   crosses the box 68 / 80 / 60 / 50 / 83 % ; other air ending east of 19E 30 / 19 / 36 / 47 / 15 %
+   same, to 20.5E                                 crosses the box 79 / 87 / 72 / 64 / 89 % ; other air ending east of 19E 19 / 11 / 26 / 34 / 9 %
+   same, to 21E                                   crosses the box 86 / 90 / 80 / 74 / 91 % ; other air ending east of 19E 13 / 8 / 17 / 25 / 7 %
+   16-17.8N 16.5-19E (centre of the depression)   crosses the box 11 / 15 / 10 / 6 / 21 % ; other air ending east of 19E 82 / 77 / 84 / 88 / 71 %
+   of the 'east' dust of the report (arrival at N'Djamena): path within 50 km of the box 69 %, 100 km 93 %, 200 km 99 % ; path crossing Ennedi (16-19N 21-24E) 94 %
+
+850 hPa ; five arrival points: N'Djamena / 0.5 degree N / S / E / W
+   15.5-18N 14.5-19.5E (report)                   crosses the box 28 / 30 / 25 / 23 / 32 % ; other air ending east of 19E 67 / 66 / 70 / 72 / 65 %
+   same, to 20E                                   crosses the box 30 / 33 / 27 / 26 / 35 % ; other air ending east of 19E 65 / 62 / 68 / 70 / 62 %
+   same, to 20.5E                                 crosses the box 33 / 38 / 31 / 30 / 39 % ; other air ending east of 19E 63 / 58 / 64 / 66 / 57 %
+   same, to 21E                                   crosses the box 42 / 47 / 38 / 34 / 47 % ; other air ending east of 19E 54 / 49 / 58 / 62 / 50 %
+   16-17.8N 16.5-19E (centre of the depression)   crosses the box 18 / 20 / 17 / 16 / 21 % ; other air ending east of 19E 75 / 72 / 76 / 78 / 71 %
+   of the 'east' dust of the report (arrival at N'Djamena): path within 50 km of the box 7 %, 100 km 25 %, 200 km 62 % ; path crossing Ennedi (16-19N 21-24E) 37 %
+
+Link E1 - observed dust by origin of the air (925 hPa, December-March): rank correlation, 95 % interval (whole months), then for equal wind along the path
+   test days air over Bodele (3 or 4 paths of 4)  173 d : +0.37 (+0.19 to +0.53) ; +0.33
+   test days air from the east (3 or 4 of 4)      122 d : +0.63 (+0.46 to +0.80) ; +0.60
+   test days no path over Bodele                   65 d : +0.51 (+0.16 to +0.80) ; +0.47
+   all days  air over Bodele (3 or 4 paths of 4)  254 d : +0.52 (+0.37 to +0.63) ; +0.46
+   all days  air from the east (3 or 4 of 4)      187 d : +0.69 (+0.57 to +0.80) ; +0.63
+   all days  no path over Bodele                   99 d : +0.59 (+0.33 to +0.78) ; +0.55

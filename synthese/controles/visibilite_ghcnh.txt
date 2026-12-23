@@ -1,0 +1,24 @@
+(2) Part des heures de jour (nov–mars) dont la visibilité GHCNh vient d'un SYNOP (FM12) / METAR (FM15) / autre :
+visibility_Report_Type  FM12  FM15  FM94_1    NA
+row_0                                           
+2019                    0.38  0.62    0.00  0.00
+2020                    0.39  0.61    0.00  0.00
+2021                    0.41  0.59    0.00  0.00
+2022                    0.61  0.39    0.00  0.00
+2023                    0.87  0.13    0.00  0.00
+2024                    0.84  0.16    0.00  0.00
+2025                    0.90  0.07    0.00  0.03
+2026                    0.00  0.00    0.66  0.34
+    part des valeurs ≥ 10 km : FM12 0.66 ; FM15 0.0
+
+(1) Q1 (règle : corrélation vis_min journalière > 0,9 et même classement « vis ≤ 5 km » ≥ 90 %) :
+   GHCNh tel que lu (ghcnh_jour)  vs ISD comme v1 (drop_duplicates)   : 739 j ; r = 0.972 ; accord ≤ 5 km 99.2 % → OK
+   GHCNh tel que lu (ghcnh_jour)  vs ISD METAR seuls (FM-15)          : 724 j ; r = 0.677 ; accord ≤ 5 km 78.5 % → ÉCHEC
+   GHCNh METAR seuls              vs ISD comme v1 (drop_duplicates)   : 366 j ; r = 0.946 ; accord ≤ 5 km 97.8 % → OK
+   GHCNh METAR seuls              vs ISD METAR seuls (FM-15)          : 366 j ; r = 0.920 ; accord ≤ 5 km 94.8 % → OK
+
+(3) Test 2025-26 (déc.–mars), T1 / T2 / T3 :
+   publié (GHCNh tel que lu)    116 j : T1 +0.31 ; T2 +0.29 ; T3 +0.34
+   METAR (FM15) seuls           1 j : T1 +nan ; T2 +nan ; T3 +nan
+   contrôle : vis_min relu = vis_min de lien_2025_26.csv : True
+   2025-26 déc–mars : vis_min (tous) ≠ vis_min (METAR) sur 100 % des jours ; médianes 1.4 / 6.0 km

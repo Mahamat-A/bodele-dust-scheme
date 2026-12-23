@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 import numpy as np, pandas as pd
 WWM = "--ww-metar" in sys.argv          # variante de sensibilité : temps présent des METAR seuls (ajoutée le 15/12, après le calcul principal)
-# 19/12/2026 (audit A, adopté par l'auteur) : les heures saturées du BAM-1020 sont GARDÉES par défaut (règle « metar ») ;
+# 19/12/2026 (audit A) : les heures saturées du BAM-1020 sont GARDÉES par défaut (règle « metar ») ;
 # --sans-sat reproduit la fourchette publiée le 15/12 (qc = 0 seul, 43–70 %), sorties suffixées _qc0.
 SAT = None if "--sans-sat" in sys.argv else next((x.split("=")[1] for x in sys.argv if x.startswith("--sat=")), "tempete")
 SATV = float(next((x.split("=")[1] for x in sys.argv if x.startswith("--sat-val=")), 985))  # valeur donnée aux heures saturées (985 = borne basse)
@@ -37,7 +37,7 @@ d = pd.DataFrame({"n_metar": jour.vis_km.resample("D").count(), "pous_strict": c
                   "vis_min": jour.vis_km.resample("D").min(), "vis_basse": ((jour.vis_km <= 5) & ~pluie).astype(int).resample("D").max().astype(bool)})
 a = pd.read_csv(B / "donnees/ambassade_pm25_finale.csv", index_col=0, parse_dates=True)
 if SAT:  # Heures marquées par le contrôle qualité, gardées pendant une tempête confirmée (règles fixées le 19/12/2026, APRÈS avoir vu les données) :
-    # « tempete » (défaut, décision de l'auteur 19/12 23h35) : heure saturée (bit 1), pic isolé (bit 4) ou invalide officiel 2021 (bit 8), gardée si un
+    # « tempete » (défaut, 19/12) : heure saturée (bit 1), pic isolé (bit 4) ou invalide officiel 2021 (bit 8), gardée si un
     #   METAR OU un SYNOP à ±1 h donne une visibilité ≤ 5 km (les 11 heures saturées sans METAR ont toutes un SYNOP à 0,6–4 km) ; « bloquée » seule (bit 2) exclue ;
     # « metar » : heures saturées seules, confirmées par un METAR (version de 16h20) ; « toutes » : toutes les heures saturées.
     sat = (a.qc & 1) > 0

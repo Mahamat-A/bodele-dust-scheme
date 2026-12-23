@@ -1,5 +1,5 @@
 """Télécharge les profils d'aérosols CALIOP niveau 2 5 km (V5-00) qui passent au-dessus de 11–18,5 N, 13–20 E pendant F1, F2, F3
-(vérification V4 du 14/12/2026). Recherche CMR publique ; téléchargement avec le jeton Earthdata de l'auteur (~/.earthdata_token, jamais affiché).
+(vérification V4 du 14/12/2026). Recherche CMR publique ; téléchargement avec un jeton Earthdata personnel, lu dans ~/.earthdata_token.
 6 téléchargements en parallèle. -> donnees/calipso/*.hdf"""
 import json, urllib.request
 from concurrent.futures import ThreadPoolExecutor

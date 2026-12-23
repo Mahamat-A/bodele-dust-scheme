@@ -1,5 +1,5 @@
 """[VERSION FRANÇAISE, 16/12/2026, tracé seul, sans codes internes] Figure de lien_2025_26.py redessinée SANS recalcul :
-reads synthese/lien_2025_26.csv (written by lien_2025_26.py) and synthese/lien_ndjamena_v2.csv (5 known seasons); same formulas
+reads synthese/lien_2025_26.csv (written by lien_2025_26.py) and synthese/lien_ndjamena_v3.csv (5 known seasons); same formulas
 as lien_2025_26.py for T1–T3 and the reference seasons. N'écrit que synthese/fig_lien_2025_26_fr.png."""
 import sys
 from pathlib import Path
@@ -18,7 +18,7 @@ T = D[D.index.month != 11]
 t1, t2, t3 = rs(T.E1, T.mvis), partielle(T.E1, T.mvis, T.N), rs(T.I2, T.mvis)
 q = pd.qcut(T.E1.rank(method="first"), 3, labels=["bas", "moyen", "haut"])
 g = jours("CDI0000FTTJ"); g = g[g.n >= 6]; g["mvis"] = -g.vis_min
-V = pd.read_csv(B / "synthese/lien_ndjamena_v2.csv", parse_dates=["t"]).set_index("t")[["E1", "N", "I2", "saison", "test"]]
+V = pd.read_csv(B / "synthese/lien_ndjamena_v3.csv", parse_dates=["t"]).set_index("t")[["E1", "N", "I2", "saison", "test"]]
 R = V.join(g[["mvis", "pous"]], how="inner"); R = R[R.index.month != 11]
 ref = {s: (rs(x.E1, x.mvis), partielle(x.E1, x.mvis, x.N), rs(x.I2, x.mvis)) for s in range(2020, 2025) for x in [R[R.saison == s]]}
 print(f"2025-26 Dec–Mar {len(T)} days: T1 {t1:+.2f}  T2 {t2:+.2f}  T3 {t3:+.2f}"); print({s: tuple(round(v, 2) for v in r) for s, r in ref.items()})

@@ -58,7 +58,7 @@ for a, z, ti in ((ax[0], A_, "Map A: windows F4, F5, F6, F8, F10"), (ax[1], B_, 
     zmax = np.nanmax(z); pas = zmax / 4; cm = ListedColormap(plt.get_cmap("Oranges")(np.linspace(0.3, 0.95, 3)))
     p = a.pcolormesh(np.arange(3, 27), np.arange(10, 24), np.ma.masked_less(z, pas), cmap=cm, norm=BoundaryNorm([pas, 2 * pas, 3 * pas, zmax], cm.N))
     fig.colorbar(p, ax=a, shrink=0.8, label="daytime onsets per 100 clear hours", format="%.2g")
-    for b_, n in (((15.5, 18.0, 14.5, 19.5), "Bodélé complex"), ((17.8, 20.0, 17.0, 21.0), "Djourab")):
+    for b_, n in (((15.5, 18.0, 14.5, 19.5), "Bodélé complex"), ((17.8, 20.0, 17.0, 21.0), "north of Faya")):
         a.add_patch(plt.Rectangle((b_[2], b_[0]), b_[3] - b_[2], b_[1] - b_[0], fill=False, ec="k", lw=0.8, ls="--")); a.text(b_[2], b_[1] + 0.2, n, fontsize=8)
     a.plot(15.05, 12.13, "k*", ms=9); a.set(xlim=(3, 26), ylim=(10, 23), aspect="equal", title=ti)
 c = ax[2]; c.plot(A_[ok], B_[ok], "o", color="#2c5d8f", ms=4, alpha=0.7)

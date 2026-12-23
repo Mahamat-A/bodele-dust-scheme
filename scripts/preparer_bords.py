@@ -1,4 +1,4 @@
-"""Expérience « bords seuls » F1 / F2 (accord de l'auteur le 14/12/2026) : prépare runs_bords/<nom>/wrf exactement
+"""Expérience « bords seuls » F1 / F2 (14/12/2026) : prépare runs_bords/<nom>/wrf exactement
 comme F3 (13/12) — copies des wrfinput / wrfbdy de la simulation maison, mêmes liens vers les fichiers de WRF, namelist maison avec SEULEMENT
 dust_alpha = 0, chem_in_opt = 1, 1, 0 et have_bcs_chem = .true. pour d01 — puis écrit la poussière CAMS (ecrire_bords_cams.py) et contrôle
 la colonne initiale à N'Djamena (WRF contre CAMS entre le sol et le sommet de WRF, écart toléré 2 %).

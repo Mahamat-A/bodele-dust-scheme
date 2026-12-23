@@ -1,0 +1,4 @@
+carte _A5fen: max 2.62 ; Djourab moyenne 0.027 → max/Djourab = 96 ; cases Djourab non nulles 2/8
+carte _B    : max 2.29 ; Djourab moyenne 0.144 → max/Djourab = 16 ; cases Djourab non nulles 5/8
+carte _AB   : max 2.45 ; Djourab moyenne 0.087 → max/Djourab = 28 ; cases Djourab non nulles 6/8
+points ERA5 communs aux deux boîtes : 11 (lat [np.float64(18.0)] )

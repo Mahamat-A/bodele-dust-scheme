@@ -1,0 +1,9 @@
+C toutes 2.747e-11 (51 passages E > 0 sur 93) ; Pearson tous +0.80, E>0 +0.75
+part de Σ E² portée par les 3 / 5 / 10 plus gros passages : [np.float64(0.53), np.float64(0.63), np.float64(0.83)] ; dates : ['15/02/2023 12h F6', '27/03/2021 12h F2', '26/03/2022 09h F4', '28/03/2022 09h F4', '17/02/2023 12h F6']
+C sans les 3 plus gros : 3.358e-11 (×1.22)
+C sans les 5 plus gros : 3.521e-11 (×1.28)
+C par fenêtre : {'F1': '4.18e-11 (6)', 'F10': '7.28e-12 (3)', 'F2': '2.99e-11 (6)', 'F3': '1.17e-11 (8)', 'F4': '2.56e-11 (7)', 'F5': '3.73e-11 (2)', 'F6': '2.49e-11 (10)', 'F7': '5.33e-11 (4)', 'F8': '2.53e-11 (3)', 'F9': '3.59e-11 (2)'}
+médiane des rapports F/E (E > 0) : 5.689e-11 (×2.07)
+C sans F1–F3 (fenêtres jugées dans WRF) : 2.712e-11 (×0.99)
+bootstrap par jours (2000) : IC 90 % 2.45e-11 – 3.31e-11 (×0.89 à ×1.21)
+passages E = 0 : flux médian +314 kg/s ; part des passages E = 0 avec flux > 0 : 0.83

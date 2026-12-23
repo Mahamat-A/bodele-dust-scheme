@@ -1,0 +1,40 @@
+Results that depend on the observed dust in N'Djamena, version 3 (22/12/2026)
+
+1) Link: Bodele emission of the day before (E1) and observed dust ; test days = outside the ten windows ; rules: E1 > 0.4, E1 | N > 0.3, I2 > 0.3
+  version 3 (dust at midday)                     test     467 d : E1 +0.446 ; E1 | N +0.395 ; I2 +0.430 ; N alone +0.313 ; with the upper limit: E1 +0.389, I2 +0.356 ; rules met / met / met
+  version 3 (dust at midday)                     windows  168 d : E1 +0.744 ; E1 | N +0.640 ; I2 +0.748 ; N alone +0.539 ; with the upper limit: E1 +0.642, I2 +0.622
+  same, METAR reports only                       test     467 d : E1 +0.299 ; E1 | N +0.253 ; I2 +0.319 ; N alone +0.228 ; with the upper limit: E1 +0.388, I2 +0.351 ; rules NOT met / NOT met / met
+  same, METAR reports only                       windows  168 d : E1 +0.600 ; E1 | N +0.466 ; I2 +0.613 ; N alone +0.472 ; with the upper limit: E1 +0.641, I2 +0.621
+  dust at any time 06-18 UTC, version 3 clock    test     467 d : E1 +0.371 ; E1 | N +0.343 ; I2 +0.315 ; N alone +0.165 ; with the upper limit: E1 +0.389, I2 +0.356 ; rules NOT met / met / met
+  dust at any time 06-18 UTC, version 3 clock    windows  168 d : E1 +0.667 ; E1 | N +0.561 ; I2 +0.666 ; N alone +0.460 ; with the upper limit: E1 +0.642, I2 +0.622
+  PM2.5 itself, no separation                    test     467 d : E1 +0.366 ; E1 | N +0.329 ; I2 +0.343 ; N alone +0.210 ; with the upper limit: E1 +0.366, I2 +0.343 ; rules NOT met / met / met
+  PM2.5 itself, no separation                    windows  168 d : E1 +0.644 ; E1 | N +0.539 ; I2 +0.623 ; N alone +0.437 ; with the upper limit: E1 +0.644, I2 +0.623
+  version 3, flagged storm hours left out        test     464 d : E1 +0.444 ; E1 | N +0.397 ; I2 +0.415 ; N alone +0.296 ; with the upper limit: E1 +0.385, I2 +0.339 ; rules met / met / met
+  version 3, flagged storm hours left out        windows  165 d : E1 +0.724 ; E1 | N +0.624 ; I2 +0.731 ; N alone +0.514 ; with the upper limit: E1 +0.617, I2 +0.599
+  version 1.0.1 of the report (for comparison)   test     467 d : E1 +0.372 ; E1 | N +0.345 ; I2 +0.316 ; N alone +0.165 ; with the upper limit: E1 +0.401, I2 +0.334 ; rules NOT met / met / met
+  version 1.0.1 of the report (for comparison)   windows  168 d : E1 +0.670 ; E1 | N +0.564 ; I2 +0.665 ; N alone +0.461 ; with the upper limit: E1 +0.645, I2 +0.596
+  version 3, test days: 308 of 467 days have no observed dust (lower limit 0) ; dust days 177
+  by season, E1 : 2020-21 +0.41 (85 d) ; 2021-22 +0.60 (103 d) ; 2022-23 +0.57 (100 d) ; 2023-24 +0.38 (86 d) ; 2024-25 +0.31 (93 d)
+  95 % interval, whole months drawn at random : E1 +0.31 to +0.57 ; I2 +0.28 to +0.56
+  by fifth of E1 (lowest to highest) : mean observed dust 6 / 12 / 21 / 31 / 113 ug/m3 ; share of dust days 16 / 26 / 35 / 39 / 73 % ; dust day or not, area under the ROC curve 0.72
+  November alone : E1 +0.21 (120 d, 13 dust) ; December-March +0.53 (347 d) ; mean observed dust, all days : November 5, December-March 57 ug/m3
+
+2) Origin of the air (72 h back-trajectories, December-March): share of the observed dust (lower / upper limit) and share of the air
+  925 hPa, version 3 (dust at midday)                     514 d : Bodele 49 / 52 % (air 59 %) ; East 48 / 45 % (air 39 %) ; North 3 / 2 % (air 1 %) ; South-west 1 / 1 % (air 2 %) ; stagnant 0 / 0 % (air 0 %)
+  925 hPa, same, METAR reports only                       514 d : Bodele 48 / 52 % (air 59 %) ; East 47 / 45 % (air 39 %) ; North 4 / 2 % (air 1 %) ; South-west 1 / 1 % (air 2 %) ; stagnant 0 / 0 % (air 0 %)
+  925 hPa, dust at any time 06-18 UTC, version 3 clock    514 d : Bodele 49 / 52 % (air 59 %) ; East 48 / 45 % (air 39 %) ; North 3 / 2 % (air 1 %) ; South-west 1 / 1 % (air 2 %) ; stagnant 0 / 0 % (air 0 %)
+  925 hPa, version 3, flagged storm hours left out        508 d : Bodele 48 / 52 % (air 59 %) ; East 48 / 45 % (air 39 %) ; North 2 / 2 % (air 1 %) ; South-west 1 / 1 % (air 2 %) ; stagnant 0 / 0 % (air 0 %)
+  925 hPa, version 1.0.1 of the report (for comparison)   514 d : Bodele 49 / 51 % (air 59 %) ; East 48 / 45 % (air 39 %) ; North 3 / 2 % (air 1 %) ; South-west 1 / 1 % (air 2 %) ; stagnant 0 / 0 % (air 0 %)
+     925 hPa, days with at least 3 of 4 trajectories from Bodele : 254 ; mean observed dust 41-89 ug/m3 ; share of dust days 44 %
+     925 hPa, days with at least 3 of 4 trajectories from East : 187 ; mean observed dust 73-127 ug/m3 ; share of dust days 58 %
+     925 hPa, Bodele days : E1 > 0 62 ug/m3 (156 d), E1 = 0 9 ug/m3 (98 d)
+     925 hPa, 95 % interval (whole months drawn at random) : Bodele 42-55 %, East 41-54 %
+  850 hPa, version 3 (dust at midday)                     514 d : Bodele 28 / 29 % (air 32 %) ; East 67 / 64 % (air 58 %) ; North 2 / 2 % (air 3 %) ; South-west 2 / 3 % (air 5 %) ; stagnant 1 / 2 % (air 3 %)
+  850 hPa, same, METAR reports only                       514 d : Bodele 30 / 29 % (air 32 %) ; East 65 / 64 % (air 58 %) ; North 3 / 2 % (air 3 %) ; South-west 1 / 3 % (air 5 %) ; stagnant 1 / 2 % (air 3 %)
+  850 hPa, dust at any time 06-18 UTC, version 3 clock    514 d : Bodele 27 / 29 % (air 32 %) ; East 66 / 64 % (air 58 %) ; North 2 / 2 % (air 3 %) ; South-west 3 / 3 % (air 5 %) ; stagnant 2 / 2 % (air 3 %)
+  850 hPa, version 3, flagged storm hours left out        508 d : Bodele 27 / 29 % (air 31 %) ; East 69 / 64 % (air 59 %) ; North 2 / 2 % (air 3 %) ; South-west 2 / 3 % (air 5 %) ; stagnant 1 / 2 % (air 3 %)
+  850 hPa, version 1.0.1 of the report (for comparison)   514 d : Bodele 27 / 29 % (air 32 %) ; East 67 / 64 % (air 58 %) ; North 2 / 2 % (air 3 %) ; South-west 3 / 3 % (air 5 %) ; stagnant 2 / 2 % (air 3 %)
+     850 hPa, days with at least 3 of 4 trajectories from Bodele : 149 ; mean observed dust 48-98 ug/m3 ; share of dust days 48 %
+     850 hPa, days with at least 3 of 4 trajectories from East : 292 ; mean observed dust 66-118 ug/m3 ; share of dust days 55 %
+     850 hPa, Bodele days : E1 > 0 75 ug/m3 (83 d), E1 = 0 13 ug/m3 (66 d)
+     850 hPa, 95 % interval (whole months drawn at random) : Bodele 20-36 %, East 60-75 %

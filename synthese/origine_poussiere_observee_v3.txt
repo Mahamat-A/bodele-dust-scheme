@@ -1,0 +1,28 @@
+Origine de la poussière observée à N'Djamena (rétrotrajectoires ERA5 72 h) — 22/12/2026 11:57
+[925 hPa, décembre–mars, 514 jours] part de la poussière observée (borne basse / haute) et part des lâchers :
+   Bodélé      48.7 % /  52.1 %  | lâchers  58.5 % | jours dominés 254, poussière moyenne   41.4 µg/m³ (haute   89.3)
+   stagnant     0.0 % /   0.0 %  | lâchers   0.0 % | jours dominés   0, poussière moyenne    nan µg/m³ (haute    nan)
+   Est         47.5 % /  44.9 %  | lâchers  39.1 % | jours dominés 187, poussière moyenne   73.3 µg/m³ (haute  127.2)
+   Nord         3.2 % /   2.1 %  | lâchers   0.8 % | jours dominés   3, poussière moyenne  231.9 µg/m³ (haute  276.5)
+   Sud-Ouest    0.6 % /   1.0 %  | lâchers   1.6 % | jours dominés   6, poussière moyenne   14.5 µg/m³ (haute   53.1)
+P1 jours « Bodélé » les plus poussiéreux : NON (Bodélé 41, stagnant nan, Est 73, Nord 232, Sud-Ouest 15)
+P2 « Est » ≥ 20 % de la poussière observée : OUI (48 %)
+P3 jours « Bodélé » : E1 > 0 62 µg/m³ (156 j) contre E1 = 0 9 (98 j) → OUI
+[925 hPa, novembre (à part), 112 jours] part de la poussière observée (borne basse / haute) et part des lâchers :
+   Bodélé      58.8 % /  62.1 %  | lâchers  65.8 % | jours dominés  61, poussière moyenne    3.6 µg/m³ (haute   37.6)
+   stagnant     0.0 % /   0.0 %  | lâchers   0.0 % | jours dominés   0, poussière moyenne    nan µg/m³ (haute    nan)
+   Est         41.2 % /  37.3 %  | lâchers  33.7 % | jours dominés  30, poussière moyenne    4.5 µg/m³ (haute   42.7)
+   Nord         0.0 % /   0.0 %  | lâchers   0.0 % | jours dominés   0, poussière moyenne    nan µg/m³ (haute    nan)
+   Sud-Ouest    0.0 % /   0.6 %  | lâchers   0.4 % | jours dominés   0, poussière moyenne    nan µg/m³ (haute    nan)
+[850 hPa, décembre–mars, 514 jours] part de la poussière observée (borne basse / haute) et part des lâchers :
+   Bodélé      28.0 % /  29.5 %  | lâchers  31.7 % | jours dominés 149, poussière moyenne   47.6 µg/m³ (haute   98.5)
+   stagnant     1.0 % /   1.7 %  | lâchers   2.7 % | jours dominés  12, poussière moyenne   27.0 µg/m³ (haute   79.0)
+   Est         67.4 % /  63.5 %  | lâchers  58.4 % | jours dominés 292, poussière moyenne   66.1 µg/m³ (haute  118.1)
+   Nord         2.0 % /   2.0 %  | lâchers   2.6 % | jours dominés  11, poussière moyenne   51.3 µg/m³ (haute   93.1)
+   Sud-Ouest    1.5 % /   3.2 %  | lâchers   4.6 % | jours dominés  16, poussière moyenne   16.0 µg/m³ (haute   76.7)
+[850 hPa, novembre (à part), 112 jours] part de la poussière observée (borne basse / haute) et part des lâchers :
+   Bodélé       0.0 % /  26.4 %  | lâchers  34.4 % | jours dominés  33, poussière moyenne    0.0 µg/m³ (haute   32.5)
+   stagnant     0.0 % /   2.2 %  | lâchers   2.2 % | jours dominés   3, poussière moyenne    0.0 µg/m³ (haute   37.4)
+   Est        100.0 % /  68.7 %  | lâchers  57.6 % | jours dominés  62, poussière moyenne    9.8 µg/m³ (haute   51.1)
+   Nord         0.0 % /   1.3 %  | lâchers   2.5 % | jours dominés   2, poussière moyenne    0.0 µg/m³ (haute   23.8)
+   Sud-Ouest    0.0 % /   1.5 %  | lâchers   3.3 % | jours dominés   1, poussière moyenne    0.0 µg/m³ (haute    2.7)

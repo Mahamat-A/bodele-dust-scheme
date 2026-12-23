@@ -1,4 +1,4 @@
-"""Lance les simulations « bords seuls » F1 puis F2 (accord de l'auteur le 14/12/2026), avec le lanceur éprouvé de enchainer_maison.py
+"""Lance les simulations « bords seuls » F1 puis F2 (14/12/2026), avec le lanceur éprouvé de enchainer_maison.py
 (gardien de mémoire, gardien de blocage). Écrit <run>/fin.txt à la fin de chaque simulation. Journal : runs_bords/journal.log"""
 import sys
 from pathlib import Path

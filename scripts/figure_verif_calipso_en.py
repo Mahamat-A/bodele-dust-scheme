@@ -6,7 +6,7 @@ matplotlib.use("Agg"); import matplotlib.pyplot as plt
 B = Path(__file__).resolve().parents[1]; S = B / "synthese"
 P = np.load(S / "verif_calipso_profils.npz"); Z = P["Z"]
 OR, K_, GR, VI = "#c0622b", "#222222", "#9a9a9a", "#6a3d9a"
-TIT = {"F1": "F1 clean (Jan 2021)", "F2": "F2 dusty (Mar 2021)", "F3": "F3 clean (Dec 2021)"}
+TIT = {"F1": "F1 (Jan 2021)", "F2": "F2 (Mar 2021)", "F3": "F3 (Dec 2021)"}
 COL = [("nord (Bodélé)", "jour", "Bodélé, day (≈ 13:30)"), ("nord (Bodélé)", "nuit", "Bodélé, night (≈ 01:30)"),
        ("sud (N'Djamena)", "jour", "South / N'Djamena, day"), ("sud (N'Djamena)", "nuit", "South / N'Djamena, night")]
 fig, ax = plt.subplots(3, 4, figsize=(15, 12), sharey=True)

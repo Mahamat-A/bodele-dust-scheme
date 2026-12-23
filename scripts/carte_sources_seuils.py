@@ -210,7 +210,7 @@ def carte(ax, z, titre, lab):
     p = ax.pcolormesh(np.arange(LON0, LON1 + 1), np.arange(LAT0, LAT1 + 1), np.ma.masked_less(z, pas), cmap=cm, norm=BoundaryNorm(bornes, cm.N))
     fig.colorbar(p, ax=ax, shrink=0.8, label=lab, format="%.2g")
     ax.contour(LO, LA, relief.astype(float), levels=[0.5], colors="0.55", linewidths=0.6)
-    for b, n in ((BODELE, "Bodélé"), (DJOURAB, "Djourab")):
+    for b, n in ((BODELE, "Bodélé"), (DJOURAB, "north of Faya")):
         ax.add_patch(plt.Rectangle((b[2], b[0]), b[3] - b[2], b[1] - b[0], fill=False, ec="k", lw=0.8, ls="--")); ax.text(b[3] + 0.1, b[1] - 0.1, n, fontsize=8, va="top")
     ax.plot(15.05, 12.13, "k*", ms=9); ax.set(xlim=ext[:2], ylim=ext[2:], aspect="equal", title=titre)
 

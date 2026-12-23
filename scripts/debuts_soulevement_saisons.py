@@ -176,7 +176,7 @@ a.plot(G5.lon, G5.lat, "o", mfc="none", mec="#2c5d8f", ms=6, label="onsets in F5
 a.contour(LO, LA, relief.astype(float), levels=[0.5], colors="0.5", linewidths=0.6)
 for z, (p_, q, x0, x1) in REG.items():
     a.add_patch(plt.Rectangle((x0, p_), x1 - x0, q - p_, fill=False, ec="k", lw=0.8, ls="--"))
-    a.text(x1 + 0.1, q - 0.1, z.replace("bande du trajet", "band on the path"), fontsize=7.5, va="top")
+    a.text(x1 + 0.1, q - 0.1, {"bande du trajet": "band on the way", "Djourab": "north of Faya"}.get(z, z), fontsize=7.5, va="top")
 a.plot(15.05, 12.13, "k*", ms=9); a.legend(fontsize=7.5, loc="lower right", frameon=False)
 a.set(xlim=(3, 26), ylim=(10, 23.5), aspect="equal", title="Where: dust onsets, 4 dust windows 2022–2025\n(grey line: terrain > 800 m, excluded)")
 b2 = fig.add_subplot(gs[1])

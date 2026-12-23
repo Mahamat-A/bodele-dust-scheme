@@ -84,7 +84,7 @@ np.savez(B / "synthese/carte_modis_independante.npz", f05=f05, f02=f02, ssm=SSM,
 fig, ax = plt.subplots(1, 4, figsize=(19, 4.6))
 ext = [LON0, LON1, LAT0, LAT1]
 for a, (titre, x, cm) in zip(ax[:3], (("Our map: SEVIRI onset frequency (%)", notre, "Oranges"),
-                                     ("MODIS Deep Blue: % of passes with AOD ≥ 0.5\n(Dec–Mar 2020-21 to 2024-25)", f05, "Oranges"),
+                                     ("MODIS: % of passes with AOD ≥ 0.5\n(Dec–Mar 2020-21 to 2024-25)", f05, "Oranges"),
                                      ("Parajuli & Zender (2017) sediment supply map", SSM, "Oranges"))):
     im = a.imshow(x, origin="lower", extent=ext, cmap=cm, aspect="auto"); plt.colorbar(im, ax=a, shrink=0.8)
     for b, c in ((BODELE, "#1f4e79"), (DJOURAB, "#555555")):
@@ -93,7 +93,7 @@ for a, (titre, x, cm) in zip(ax[:3], (("Our map: SEVIRI onset frequency (%)", no
 ax[0].set_ylabel("latitude (°N)")
 ax[3].scatter(f05[com], notre[com], s=18, c="#d4531a", alpha=0.75, label="1° cells")
 ax[3].scatter(f05[bod], notre[bod], s=40, facecolors="none", edgecolors="#1f4e79", lw=1.6, label="Bodélé")
-ax[3].scatter(f05[djo], notre[djo], s=40, facecolors="none", edgecolors="#555555", lw=1.6, label="Djourab")
+ax[3].scatter(f05[djo], notre[djo], s=40, facecolors="none", edgecolors="#555555", lw=1.6, label="north of Faya")
 ax[3].set_xlabel("MODIS: % of passes with AOD ≥ 0.5"); ax[3].set_ylabel("our SEVIRI onset frequency (%)")
 ax[3].set_title(f"Spearman {r1:+.2f} (rule > 0.4)", fontsize=10); ax[3].legend(fontsize=8); ax[3].grid(alpha=0.3)
 fig.tight_layout(); fig.savefig(B / "synthese/fig_carte_modis_independante.png", dpi=130); print(B / "synthese/fig_carte_modis_independante.png")

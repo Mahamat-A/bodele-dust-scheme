@@ -1,0 +1,5 @@
+part 06–11 UTC par fenêtre poussière (débuts gardés) : {'F10': 80, 'F4 ': 87, 'F6 ': 93, 'F8 ': 85} ; réunies 87.6
+U10 médian (4 fenêtres poussière, gardés) : 9.432
+débuts de jour (5 fenêtres, carte A) : 434 ; Bodélé + bordure SO 92 (21 %) ; complexe 15,5–18 N 14,5–19,5 E 111 (26 %) ; à l'ouest de 12 E 186 (43 %)
+jours qui portent le plus de débuts : {'15/02/2023': 44, '25/01/2024': 41, '16/03/2022': 40, '15/03/2022': 27, '16/02/2023': 21} ; 5 jours = 40 % des débuts
+complexe : jours avec débuts 42 ; 3 premiers jours = 19 %

@@ -1,0 +1,7 @@
+T1 = Spearman(E1, −vis_min), déc.–mars, jours de lien_ndjamena_v3.csv
+  2020: ISD METAR seuls +0.48 (96 j) ; ISD SYNOP seuls +0.53 (92 j) ; GHCNh tel que lu +0.45 (96 j)
+  2021: ISD METAR seuls +0.60 (108 j) ; ISD SYNOP seuls +0.63 (108 j) ; GHCNh tel que lu +0.58 (108 j)
+  2022: ISD METAR seuls +0.46 (107 j) ; ISD SYNOP seuls +0.62 (105 j) ; GHCNh tel que lu +0.56 (107 j)
+  2023: ISD METAR seuls +0.36 (100 j) ; ISD SYNOP seuls +0.51 (100 j) ; GHCNh tel que lu +0.45 (100 j)
+  2024: ISD METAR seuls +0.20 (103 j) ; ISD SYNOP seuls +0.30 (103 j) ; GHCNh tel que lu +0.15 (103 j)
+  tout: ISD METAR seuls +0.43 (514 j) ; ISD SYNOP seuls +0.53 (508 j) ; GHCNh tel que lu +0.46 (514 j)

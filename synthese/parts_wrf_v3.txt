@@ -1,0 +1,108 @@
+Desert share of PM2.5 at N'Djamena: WRF-Chem (low / central / high, f = 0.57 / 0.72 / 0.86) and observation, same hours ; version 3 of the observed range, 22/12/2026
+
+F1 (2021-01-06 to 2021-01-19), same hours as the observed range : observed 4-63 % ; 330 hours, 0 at 985 ug/m3 ; 13 valid days, 1 with dust at midday
+   our scheme, C as calibrated                    0.8 /   1.0 /   1.2 %  does not overlap
+   AFWA                                          36.6 /  46.2 /  55.2 %  overlaps
+   boundaries only, no emission                   5.5 /   6.9 /   8.3 %  overlaps
+   boundaries + C as calibrated                   6.3 /   8.0 /   9.5 %  overlaps
+   boundaries + C x 9.8                          13.6 /  17.2 /  20.5 %  overlaps
+   our scheme, C x twin factor of the window      8.1 /  10.2 /  12.2 %  overlaps
+   daily correlation with the measurement (bin 1) : our scheme 0.04 ; boundaries only -0.21 ; boundaries + C x 9.8 0.00 ; AFWA 0.12 ; our scheme, bin 1 + 0.286 bin 2 (definition of version 1) 0.04
+   boundaries + C x 9.8, days inside the observed limits : 11 of 13 ; on dust days 0 of 1 ; dust days: simulated 100, observed 50-80 ug/m3
+
+F1 (2021-01-06 to 2021-01-19), same, valid days only : observed 4-63 % ; 307 hours, 0 at 985 ug/m3 ; 13 valid days, 1 with dust at midday
+   our scheme, C as calibrated                    1.0 /   1.2 /   1.4 %  does not overlap
+   AFWA                                          41.4 /  52.3 /  62.4 %  overlaps
+   boundaries only, no emission                   6.2 /   7.9 /   9.4 %  overlaps
+   boundaries + C as calibrated                   7.2 /   9.1 /  10.9 %  overlaps
+   boundaries + C x 9.8                          15.6 /  19.7 /  23.5 %  overlaps
+   our scheme, C x twin factor of the window      9.4 /  11.8 /  14.1 %  overlaps
+   daily correlation with the measurement (bin 1) : our scheme 0.11 ; boundaries only -0.07 ; boundaries + C x 9.8 0.09 ; AFWA 0.24 ; our scheme, bin 1 + 0.286 bin 2 (definition of version 1) 0.11
+
+F1 (2021-01-06 to 2021-01-19), flagged hours left out : observed 4-63 % ; 307 hours, 0 at 985 ug/m3 ; 13 valid days, 1 with dust at midday
+   our scheme, C as calibrated                    1.0 /   1.2 /   1.4 %  does not overlap
+   AFWA                                          41.4 /  52.3 /  62.4 %  overlaps
+   boundaries only, no emission                   6.2 /   7.9 /   9.4 %  overlaps
+   boundaries + C as calibrated                   7.2 /   9.1 /  10.9 %  overlaps
+   boundaries + C x 9.8                          15.6 /  19.7 /  23.5 %  overlaps
+   our scheme, C x twin factor of the window      9.4 /  11.8 /  14.1 %  overlaps
+   daily correlation with the measurement (bin 1) : our scheme 0.11 ; boundaries only -0.07 ; boundaries + C x 9.8 0.09 ; AFWA 0.24 ; our scheme, bin 1 + 0.286 bin 2 (definition of version 1) 0.11
+
+F2 (2021-03-18 to 2021-03-31), same hours as the observed range : observed 59-84 % ; 323 hours, 15 at 985 ug/m3 ; 14 valid days, 9 with dust at midday
+   our scheme, C as calibrated                    1.9 /   2.4 /   2.9 %  does not overlap
+   AFWA                                          37.3 /  47.1 /  56.2 %  does not overlap
+   boundaries only, no emission                   7.2 /   9.1 /  10.8 %  does not overlap
+   boundaries + C as calibrated                   9.1 /  11.5 /  13.7 %  does not overlap
+   boundaries + C x 9.8                          25.7 /  32.5 /  38.8 %  does not overlap
+   our scheme, C x twin factor of the window     12.9 /  16.3 /  19.4 %  does not overlap
+   daily correlation with the measurement (bin 1) : our scheme 0.84 ; boundaries only 0.29 ; boundaries + C x 9.8 0.89 ; AFWA 0.88 ; our scheme, bin 1 + 0.286 bin 2 (definition of version 1) 0.84
+   boundaries + C x 9.8, days inside the observed limits : 5 of 14 ; on dust days 0 of 9 ; dust days: simulated 137, observed 264-334 ug/m3
+      18/03 simulated 27 (boundaries 25) ; observed 82-136 ; total PM2.5 182
+      19/03 simulated 27 (boundaries 27) ; observed 0-96 ; total PM2.5 142
+      20/03 simulated 22 (boundaries 22) ; observed 0-85 ; total PM2.5 131
+      21/03 simulated 19 (boundaries 19) ; observed 0-70 ; total PM2.5 116
+      22/03 simulated 16 (boundaries 16) ; observed 0-71 ; total PM2.5 117
+      23/03 simulated 14 (boundaries 14) ; observed 0-35 ; total PM2.5 81
+      24/03 simulated 49 (boundaries 47) ; observed 318-378 ; total PM2.5 424
+      25/03 simulated 95 (boundaries 52) ; observed 274-340 ; total PM2.5 385
+      26/03 simulated 82 (boundaries 39) ; observed 142-211 ; total PM2.5 257
+      27/03 simulated 232 (boundaries 26) ; observed 273-343 ; total PM2.5 389
+      28/03 simulated 325 (boundaries 23) ; observed 655-726 ; total PM2.5 772
+      29/03 simulated 201 (boundaries 19) ; observed 274-352 ; total PM2.5 398
+      30/03 simulated 169 (boundaries 16) ; observed 253-331 ; total PM2.5 377
+      31/03 simulated 53 (boundaries 11) ; observed 110-189 ; total PM2.5 234
+
+F2 (2021-03-18 to 2021-03-31), same, valid days only : observed 59-84 % ; 323 hours, 15 at 985 ug/m3 ; 14 valid days, 9 with dust at midday
+   our scheme, C as calibrated                    1.9 /   2.4 /   2.9 %  does not overlap
+   AFWA                                          37.3 /  47.1 /  56.2 %  does not overlap
+   boundaries only, no emission                   7.2 /   9.1 /  10.8 %  does not overlap
+   boundaries + C as calibrated                   9.1 /  11.5 /  13.7 %  does not overlap
+   boundaries + C x 9.8                          25.7 /  32.5 /  38.8 %  does not overlap
+   our scheme, C x twin factor of the window     12.9 /  16.3 /  19.4 %  does not overlap
+   daily correlation with the measurement (bin 1) : our scheme 0.84 ; boundaries only 0.29 ; boundaries + C x 9.8 0.89 ; AFWA 0.88 ; our scheme, bin 1 + 0.286 bin 2 (definition of version 1) 0.84
+
+F2 (2021-03-18 to 2021-03-31), flagged hours left out : observed 46-79 % ; 274 hours, 0 at 985 ug/m3 ; 12 valid days, 7 with dust at midday
+   our scheme, C as calibrated                    1.2 /   1.5 /   1.8 %  does not overlap
+   AFWA                                          35.7 /  45.0 /  53.8 %  overlaps
+   boundaries only, no emission                   9.4 /  11.8 /  14.1 %  does not overlap
+   boundaries + C as calibrated                  10.5 /  13.3 /  15.9 %  does not overlap
+   boundaries + C x 9.8                          20.8 /  26.3 /  31.4 %  does not overlap
+   our scheme, C x twin factor of the window      8.0 /  10.0 /  12.0 %  does not overlap
+   daily correlation with the measurement (bin 1) : our scheme 0.62 ; boundaries only 0.59 ; boundaries + C x 9.8 0.75 ; AFWA 0.78 ; our scheme, bin 1 + 0.286 bin 2 (definition of version 1) 0.62
+
+F3 (2021-12-19 to 2022-01-01), same hours as the observed range : observed 31-58 % ; 334 hours, 0 at 985 ug/m3 ; 13 valid days, 8 with dust at midday
+   our scheme, C as calibrated                    2.8 /   3.6 /   4.3 %  does not overlap
+   AFWA                                          74.5 /  94.1 / 112.4 %  does not overlap
+   boundaries only, no emission                   4.3 /   5.5 /   6.6 %  does not overlap
+   boundaries + C as calibrated                   7.2 /   9.1 /  10.9 %  does not overlap
+   boundaries + C x 9.8                          32.2 /  40.7 /  48.6 %  overlaps
+   our scheme, C x twin factor of the window     40.7 /  51.4 /  61.4 %  overlaps
+   daily correlation with the measurement (bin 1) : our scheme 0.83 ; boundaries only 0.61 ; boundaries + C x 9.8 0.85 ; AFWA 0.85 ; our scheme, bin 1 + 0.286 bin 2 (definition of version 1) 0.82
+   boundaries + C x 9.8, days inside the observed limits : 6 of 13 ; on dust days 2 of 8 ; dust days: simulated 67, observed 51-85 ug/m3
+
+F3 (2021-12-19 to 2022-01-01), same, valid days only : observed 31-58 % ; 310 hours, 0 at 985 ug/m3 ; 13 valid days, 8 with dust at midday
+   our scheme, C as calibrated                    3.0 /   3.7 /   4.5 %  does not overlap
+   AFWA                                          74.4 /  94.0 / 112.3 %  does not overlap
+   boundaries only, no emission                   4.4 /   5.6 /   6.7 %  does not overlap
+   boundaries + C as calibrated                   7.4 /   9.3 /  11.1 %  does not overlap
+   boundaries + C x 9.8                          33.4 /  42.1 /  50.3 %  overlaps
+   our scheme, C x twin factor of the window     42.2 /  53.3 /  63.7 %  overlaps
+   daily correlation with the measurement (bin 1) : our scheme 0.82 ; boundaries only 0.59 ; boundaries + C x 9.8 0.84 ; AFWA 0.84 ; our scheme, bin 1 + 0.286 bin 2 (definition of version 1) 0.82
+
+F3 (2021-12-19 to 2022-01-01), flagged hours left out : observed 31-58 % ; 310 hours, 0 at 985 ug/m3 ; 13 valid days, 8 with dust at midday
+   our scheme, C as calibrated                    3.0 /   3.7 /   4.5 %  does not overlap
+   AFWA                                          74.4 /  94.0 / 112.3 %  does not overlap
+   boundaries only, no emission                   4.4 /   5.6 /   6.7 %  does not overlap
+   boundaries + C as calibrated                   7.4 /   9.3 /  11.1 %  does not overlap
+   boundaries + C x 9.8                          33.4 /  42.1 /  50.3 %  overlaps
+   our scheme, C x twin factor of the window     42.2 /  53.3 /  63.7 %  overlaps
+   daily correlation with the measurement (bin 1) : our scheme 0.82 ; boundaries only 0.59 ; boundaries + C x 9.8 0.84 ; AFWA 0.84 ; our scheme, bin 1 + 0.286 bin 2 (definition of version 1) 0.82
+
+Verdict of the overlap test for each reading of the observation (same hours, except the line without flagged hours)
+   reference                                F1 4-63 % F2 59-84 % F3 31-58 %  |  F1 F2 F3 : our scheme --- ; AFWA +-- ; boundaries only +-- ; boundaries + C as calibrated +-- ; boundaries + C x 9.8 +-+
+   flagged hours left out                   F1 4-63 % F2 46-79 % F3 31-58 %  |  F1 F2 F3 : our scheme --- ; AFWA ++- ; boundaries only +-- ; boundaries + C as calibrated +-- ; boundaries + C x 9.8 +-+
+   METAR reports only                       F1 0-60 % F2 56-85 % F3 18-56 %  |  F1 F2 F3 : our scheme +-- ; AFWA ++- ; boundaries only +-- ; boundaries + C as calibrated +-- ; boundaries + C x 9.8 +-+
+   dust seen 06-16 UTC                      F1 11-63 % F2 63-84 % F3 34-58 %  |  F1 F2 F3 : our scheme --- ; AFWA +-- ; boundaries only --- ; boundaries + C as calibrated --- ; boundaries + C x 9.8 +-+
+   dust seen 12-15 UTC                      F1 0-63 % F2 56-84 % F3 19-58 %  |  F1 F2 F3 : our scheme +-- ; AFWA ++- ; boundaries only +-- ; boundaries + C as calibrated +-- ; boundaries + C x 9.8 +-+
+   dust seen 06-18 UTC (old definition)     F1 34-63 % F2 64-84 % F3 38-58 %  |  F1 F2 F3 : our scheme --- ; AFWA +-- ; boundaries only --- ; boundaries + C as calibrated --- ; boundaries + C x 9.8 --+
+   clear days: visibility >= 7 km           F1 4-65 % F2 59-88 % F3 31-58 %  |  F1 F2 F3 : our scheme --- ; AFWA +-- ; boundaries only +-- ; boundaries + C as calibrated +-- ; boundaries + C x 9.8 +-+

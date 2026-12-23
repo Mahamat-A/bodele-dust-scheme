@@ -1,4 +1,4 @@
-"""[COPIE 16/12/2026 : titres sans codes internes (T1, T3) ; PNG fig_schema_hors_ligne_v2.png] Étape 4 du schéma d'émission maison : la formule assemblée, testée HORS LIGNE contre des observations indépendantes — 10/12/2026.
+"""Script de la figure 6 (PNG fig_schema_hors_ligne_v2.png). Étape 4 du schéma d'émission maison : la formule assemblée, testée HORS LIGNE contre des observations indépendantes — 10/12/2026.
 Même loi de flux et même vent pour tous ; SEULE la carte des sources change :
   - NOTRE carte : fréquence des débuts SEVIRI de jour (carte_sources_1deg.npy, 5 fenêtres F4, F5, F6, F8, F10) ;
   - « AFWA » : pondération spatiale d'AFWA = EROD (Ginoux, somme des 3 classes, geo_em d01) × β(argile) du code
@@ -163,7 +163,7 @@ def carte(ax, z, titre, lab):
     zmax = np.nanmax(z); pas = zmax / 4; cm = ListedColormap(plt.get_cmap("Oranges")(np.linspace(0.3, 0.95, 3)))
     p = ax.pcolormesh(ext[0], ext[1], np.ma.masked_less(z, pas), cmap=cm, norm=BoundaryNorm([pas, 2 * pas, 3 * pas, zmax], cm.N))
     fig.colorbar(p, ax=ax, shrink=0.75, label=lab, format="%.2g")
-    for b, n in ((COMPLEXE, "Bodélé complex"), (DJOURAB, "Djourab")):
+    for b, n in ((COMPLEXE, "Bodélé complex"), (DJOURAB, "north of Faya")):
         ax.add_patch(plt.Rectangle((b[2], b[0]), b[3] - b[2], b[1] - b[0], fill=False, ec="k", lw=0.8, ls="--")); ax.text(b[2], b[1] + 0.2, n, fontsize=7.5)
     ax.plot(15.05, 12.13, "k*", ms=8); ax.plot(19.11, 17.92, "k^", ms=6); ax.set(xlim=(3, 26), ylim=(10, 23), aspect="equal", title=titre)
 for i, (n, r) in enumerate(T2.items()):
@@ -178,6 +178,6 @@ a.legend(fontsize=8, frameon=False); a.spines[["top", "right"]].set_visible(Fals
 b = fig.add_subplot(gs[1, 2:]); nm = list(T3) + ["ERA5 wind alone"]; vals = [T3[n][0] for n in T3] + [auc_vent]
 b.barh(range(len(nm)), vals, color=list(cols) + ["#bbbbbb"]); b.axvline(0.5, color="k", lw=0.8, ls=":")
 b.set_yticks([])
-for i_, (n_, v_) in enumerate(zip(nm, vals)): b.text(0.31, i_, f"{n_}: AUC {v_:.2f}", va="center", fontsize=9, color="white" if i_ < 3 else "k"); b.set(xlim=(0.3, 1), xlabel="AUC (0.5 = no skill)", title="Faya (inside the Djourab box): predicting dust days (visibility < 5 km)")
+for i_, (n_, v_) in enumerate(zip(nm, vals)): b.text(0.31, i_, f"{n_}: AUC {v_:.2f}", va="center", fontsize=9, color="white" if i_ < 3 else "k"); b.set(xlim=(0.3, 1), xlabel="AUC (0.5 = no skill)", title="Faya-Largeau: predicting dust days (visibility < 5 km)")
 b.spines[["top", "right"]].set_visible(False)
 out = B / "synthese/fig_schema_hors_ligne_v2.png"; fig.savefig(out, dpi=100, bbox_inches="tight"); print(out)

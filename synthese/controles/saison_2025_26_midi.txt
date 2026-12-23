@@ -1,0 +1,7 @@
+E1 / E1 | N / I2 against the lowest visibility of the day (rank correlation, sign reversed) ; thresholds 0.25 / 0.20 / 0.20
+06-18 UTC (rule) : 2025-26 116 d : +0.31 / +0.29 / +0.34 ; 95 % interval of the first +0.05 to +0.54 ; days with dust or visibility <= 5 km 90 % ; by third of E1 92 / 79 / 97 % ; median of the lowest visibility 6.0 km ; visibility <= 5 km alone, by third 26 / 21 / 46 %
+     known seasons : 2020-21 +0.45 / +0.40 / +0.48 ; 2021-22 +0.58 / +0.55 / +0.56 ; 2022-23 +0.56 / +0.53 / +0.40 ; 2023-24 +0.45 / +0.38 / +0.50 ; 2024-25 +0.15 / +0.13 / +0.08
+09-16 UTC (midday) : 2025-26 116 d : +0.45 / +0.39 / +0.39 ; 95 % interval of the first +0.19 to +0.66 ; days with dust or visibility <= 5 km 46 % ; by third of E1 28 / 32 / 77 % ; median of the lowest visibility 7.5 km ; visibility <= 5 km alone, by third 5 / 11 / 31 %
+     known seasons : 2020-21 +0.50 / +0.41 / +0.55 ; 2021-22 +0.60 / +0.57 / +0.61 ; 2022-23 +0.55 / +0.45 / +0.53 ; 2023-24 +0.35 / +0.26 / +0.42 ; 2024-25 +0.20 / +0.15 / +0.18
+06-08 and 17-18 UTC : 2025-26 116 d : +0.34 / +0.32 / +0.36 ; 95 % interval of the first +0.09 to +0.55 ; days with dust or visibility <= 5 km 89 % ; by third of E1 90 / 79 / 97 % ; median of the lowest visibility 6.0 km ; visibility <= 5 km alone, by third 21 / 16 / 44 %
+     known seasons : 2020-21 +0.48 / +0.44 / +0.47 ; 2021-22 +0.57 / +0.53 / +0.57 ; 2022-23 +0.59 / +0.54 / +0.41 ; 2023-24 +0.44 / +0.38 / +0.46 ; 2024-25 +0.14 / +0.12 / +0.07

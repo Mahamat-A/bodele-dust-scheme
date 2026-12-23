@@ -1,0 +1,13 @@
+(1) parts de l'émission (somme des points, comme schema_hors_ligne.py) :
+   nous    toutes fenêtres          complexe  83.3 % ; Djourab   2.4 % ; ligne 18,0 N commune  0.7 % ; complexe sans cette ligne  82.5 %
+   nous    fenêtres de test seules  complexe  80.9 % ; Djourab   2.3 % ; ligne 18,0 N commune  0.7 % ; complexe sans cette ligne  80.2 %
+   AFWA    toutes fenêtres          complexe  17.0 % ; Djourab  66.8 % ; ligne 18,0 N commune  6.6 % ; complexe sans cette ligne  10.3 %
+   AFWA    fenêtres de test seules  complexe  16.0 % ; Djourab  62.9 % ; ligne 18,0 N commune  6.3 % ; complexe sans cette ligne   9.6 %
+   GOCART  toutes fenêtres          complexe  57.3 % ; Djourab  32.4 % ; ligne 18,0 N commune  7.2 % ; complexe sans cette ligne  49.7 %
+   GOCART  fenêtres de test seules  complexe  55.5 % ; Djourab  31.3 % ; ligne 18,0 N commune  7.0 % ; complexe sans cette ligne  48.2 %
+
+(2) MODIS, jours de test : 70 jours
+   AOD moyenne            cases ≥   1 pixels-passages (299 cases) : nous +0.21 ; AFWA -0.28 ; GOCART -0.17
+   AOD moyenne            cases ≥ 200 pixels-passages (299 cases) : nous +0.21 ; AFWA -0.28 ; GOCART -0.17
+   fréquence AOD ≥ 0,5    cases ≥   1 pixels-passages (299 cases) : nous +0.15 ; AFWA -0.35 ; GOCART -0.23
+   fréquence AOD ≥ 0,5    cases ≥ 200 pixels-passages (299 cases) : nous +0.15 ; AFWA -0.35 ; GOCART -0.23

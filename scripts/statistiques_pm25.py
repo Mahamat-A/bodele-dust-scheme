@@ -2,8 +2,8 @@
 ces chiffres n'étaient produits par aucun script déposé). Deux versions :
   - « qc0 » : méthode publiée en v1.0.0 (heures qc = 0 seules) ;
   - « tempete » (référence depuis le 19/12/2026) : qc = 0, plus les heures marquées saturées (bit 1, valeur 985 = borne basse), pic isolé (bit 4) ou
-    invalide officiel 2021 (bit 8), gardées si un METAR ou un SYNOP à ±1 h donne une visibilité ≤ 5 km (même règle que fourchette_observee_v2.py).
-Entrées : donnees/ambassade_pm25_finale.csv (fusion recalée le 19/12), donnees/isd/ndjamena_complet/*.csv, donnees/analyse_mesures/cams_eac4_ndjamena_*.nc
+    invalide officiel 2021 (bit 8), gardées si un METAR ou un SYNOP à ±1 h donne une visibilité ≤ 5 km (même règle que fourchette_observee_v3.py).
+Entrées : donnees/ambassade_pm25_finale.csv (fusion, horloge corrigée le 22/12), donnees/isd/ndjamena_complet/*.csv, donnees/cams_point/cams_eac4_ndjamena_*.nc
 (point le plus proche de 12,1 N 15,0 E, comme analyse_finale.py). Sortie : synthese/statistiques_pm25.txt
 Not in the repository: the CAMS EAC4 point files (Copernicus; size). Without them, only the PM2.5 statistics are written, to synthese/statistiques_pm25_sans_cams.txt."""
 import glob
@@ -22,7 +22,7 @@ marq = ((a.qc & 13) > 0).values
 conf = np.array([bool(x) and bool((vis[t - pd.Timedelta(hours=1):t + pd.Timedelta(hours=1)] <= 5).any()) for x, t in zip(marq, tt)])
 S = {"qc0": a[a.qc == 0].pm25, "tempete": a[(a.qc == 0).values | conf].pm25}
 
-fc = sorted(glob.glob(str(B / "donnees/analyse_mesures/cams_eac4_ndjamena_20??.nc"))); cams = None
+fc = sorted(glob.glob(str(B / "donnees/cams_point/cams_eac4_ndjamena_20??.nc"))); cams = None
 if fc:
     c = pd.concat(xr.open_dataset(x).sel(latitude=12.1, longitude=15.0, method="nearest").to_dataframe() for x in fc)
     c.index = pd.DatetimeIndex(c.index).tz_localize("UTC"); cams = (c["pm2p5"] * 1e9); cams = cams[~cams.index.duplicated()]
